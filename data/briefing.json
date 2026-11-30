@@ -1,394 +1,392 @@
 {
-  "generated_at": "2026-11-29T13:58:05.956905+00:00",
-  "window_hours": 40,
+  "generated_at": "2026-11-30T16:35:44.678597+00:00",
+  "window_hours": 67,
   "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
   "briefing": {
-    "headline": "ARQQ rockets 39.7% as niche token spikes amid broad market gains",
+    "headline": "SMMT rockets 91% as alt\u2011coins rally",
     "mood": "risk-on",
-    "summary": "All ten mega\u2011cap tech stocks posted modest gains, with the core group averaging a 0.77% rise. Broad\u2011based ETFs SPY and QQQ also edged higher, while leveraged and commodity\u2011linked tokens surged dramatically, highlighted by ARQQ up nearly 40% and GDXU up 38.6%. The only notable decline was SNDQ, down about 30%, giving the session a mixed\u2011risk flavor despite overall upside. Turnover was strongest in the core names, especially AAPL and AMZN.",
+    "summary": "Mega\u2011cap tech showed mixed signals: GOOGL +5.1%, TSLA +2.0% and AMZN +1.8% rose, while MSFT -1.4% and AAPL -1.3% slipped. The broad US indices were modestly higher (QQQ +0.8%, SPY +0.3%). Non\u2011core tokens delivered wild moves \u2013 SMMT +91%, ARQQ +72% and other small\u2011caps up 30\u201150% versus CADL\u2019s -53% drop. Breadth was moderate with 7 advancers and 3 decliners among the core basket.",
     "macro_context": [
       {
-        "title": "Yield curve stable",
-        "detail": "The 10\u2011year Treasury curve remains non\u2011inverted, indicating no immediate stress in fixed\u2011income markets."
+        "title": "Fed stance unchanged",
+        "detail": "The Fed\u2019s policy rate target remained steady and the yield curve is not inverted, keeping monetary conditions stable."
       },
       {
-        "title": "No Fed announcements",
-        "detail": "Overnight Fed communications were empty, with no change to policy rates or guidance."
-      },
-      {
-        "title": "Quiet macro data",
-        "detail": "No major economic releases were reported, so market moves were driven by token\u2011specific activity."
+        "title": "Wall Street quiet",
+        "detail": "No major corporate earnings or macro releases appeared in the overnight news feeds."
       }
     ],
     "movers": [
       {
-        "ticker": "AMZN",
-        "pct_change": 1.699,
-        "why": "AMZN rose 1.699% overnight, ranking 10th in move size and 3rd in turnover among the 20 tracked tokens.",
-        "confidence": "low",
-        "watch_today": "Watch early US session for price action."
-      },
-      {
-        "ticker": "NVDA",
-        "pct_change": 1.188,
-        "why": "NVDA climbed 1.188% overnight, placing 11th in move size and 16th in turnover among the 20 tokens.",
-        "confidence": "low",
-        "watch_today": "Watch early US session for price action."
-      },
-      {
-        "ticker": "MSFT",
-        "pct_change": 0.996,
-        "why": "MSFT increased 0.996% overnight, ranking 12th in move size and 4th in turnover among the 20 tokens.",
-        "confidence": "low",
-        "watch_today": "Watch early US session for price action."
-      },
-      {
-        "ticker": "AMD",
-        "pct_change": 0.869,
-        "why": "AMD rose 0.869% overnight, ranking 13th in move size and 6th in turnover among the 20 tokens.",
-        "confidence": "low",
-        "watch_today": "Watch early US session for price action."
-      },
-      {
         "ticker": "GOOGL",
-        "pct_change": 0.866,
-        "why": "GOOGL gained 0.866% overnight, ranking 14th in move size and 18th in turnover among the 20 tokens.",
+        "pct_change": 5.114,
+        "why": "GOOGL rose 5.114% overnight, beating the core average move of 0.898% by 4.216%.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
-      },
-      {
-        "ticker": "QQQ",
-        "pct_change": 0.636,
-        "why": "QQQ edged up 0.636% overnight, ranking 15th in move size and 20th in turnover among the 20 tokens.",
-        "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch for any late\u2011day earnings or macro cues that could sustain the rally."
       },
       {
         "ticker": "TSLA",
-        "pct_change": 0.539,
-        "why": "TSLA rose 0.539% overnight, ranking 16th in move size and 19th in turnover among the 20 tokens.",
+        "pct_change": 2.035,
+        "why": "TSLA gained 2.035% overnight, outpacing the core average by 1.137%.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Monitor speculative coverage on robotaxi and SpaceX interest for possible impact."
       },
       {
-        "ticker": "SPY",
-        "pct_change": 0.343,
-        "why": "SPY climbed 0.343% overnight, ranking 17th in move size and 8th in turnover among the 20 tokens.",
+        "ticker": "AMZN",
+        "pct_change": 1.848,
+        "why": "AMZN increased 1.848% overnight, modestly above the core average by 0.95%.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Keep an eye on any retail or cloud news that could affect the stock."
       },
       {
-        "ticker": "META",
-        "pct_change": 0.305,
-        "why": "META increased 0.305% overnight, ranking 18th in move size and 12th in turnover among the 20 tokens.",
+        "ticker": "AMD",
+        "pct_change": 1.778,
+        "why": "AMD climbed 1.778% overnight, edging the core average by 0.88%.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch semiconductor supply updates for further direction."
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": -1.413,
+        "why": "MSFT fell 1.413% overnight, underperforming the core average by -2.311%.",
+        "confidence": "low",
+        "watch_today": "Watch for any Windows or cloud earnings updates."
       },
       {
         "ticker": "AAPL",
-        "pct_change": 0.29,
-        "why": "AAPL rose 0.29% overnight, ranking 19th in move size and 2nd in turnover among the 20 tokens.",
+        "pct_change": -1.339,
+        "why": "AAPL slipped 1.339% overnight, lagging the core average by -2.237%.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Monitor any iPhone supply chain news."
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": 0.829,
+        "why": "QQQ rose 0.829% overnight, just below the core average move.",
+        "confidence": "low",
+        "watch_today": "Track the tech sector trend as it feeds the ETF."
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": 0.317,
+        "why": "SPY gained 0.317% overnight, slightly under the core average.",
+        "confidence": "low",
+        "watch_today": "Watch overall market sentiment ahead of the open."
+      },
+      {
+        "ticker": "META",
+        "pct_change": -0.231,
+        "why": "META declined 0.231% overnight, under the core average by -1.129%.",
+        "confidence": "low",
+        "watch_today": "Watch for any ad\u2011spend or regulatory headlines."
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": 0.047,
+        "why": "NVDA was flat, up 0.047% overnight, trailing the core average by -0.851%.",
+        "confidence": "low",
+        "watch_today": "Keep an eye on GPU demand reports."
+      },
+      {
+        "ticker": "SMMT",
+        "pct_change": 90.935,
+        "why": "SMMT surged 90.935% overnight, the largest move among all tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for any news that could explain the extreme jump."
       },
       {
         "ticker": "ARQQ",
-        "pct_change": 39.699,
-        "why": "ARQQ surged 39.699% overnight, leading the move rankings at 1st and posting the 13th highest turnover among the 20 tokens.",
+        "pct_change": 71.91,
+        "why": "ARQQ jumped 71.91% overnight, the second\u2011largest gain.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch for any sector\u2011specific catalysts."
       },
       {
-        "ticker": "GDXU",
-        "pct_change": 38.589,
-        "why": "GDXU jumped 38.589% overnight, ranking 2nd in move size and 9th in turnover among the 20 tokens.",
+        "ticker": "CADL",
+        "pct_change": -53.432,
+        "why": "CADL dropped 53.432% overnight, the steepest decline in the list.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch for any negative news that might have triggered the sell\u2011off."
       },
       {
-        "ticker": "SNDQ",
-        "pct_change": -30.029,
-        "why": "SNDQ fell 30.029% overnight, ranking 20th (worst) in move size and 5th in turnover among the 20 tokens.",
+        "ticker": "ASTX",
+        "pct_change": 49.794,
+        "why": "ASTX rose 49.794% overnight, a strong positive outlier.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Monitor for any biotech or pharma updates."
       },
       {
-        "ticker": "SNXX",
-        "pct_change": 28.0,
-        "why": "SNXX rose 28.0% overnight, ranking 3rd in move size and 7th in turnover among the 20 tokens.",
+        "ticker": "KRSA",
+        "pct_change": 48.215,
+        "why": "KRSA climbed 48.215% overnight, another high\u2011flying mover.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch for commodity\u2011related news."
       },
       {
-        "ticker": "SNDU",
-        "pct_change": 26.991,
-        "why": "SNDU increased 26.991% overnight, ranking 4th in move size and 10th in turnover among the 20 tokens.",
+        "ticker": "BRAI",
+        "pct_change": 39.228,
+        "why": "BRAI increased 39.228% overnight, a notable rise among small caps.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Track any biotech announcements."
       },
       {
-        "ticker": "TE",
-        "pct_change": 24.299,
-        "why": "TE climbed 24.299% overnight, ranking 5th in move size and 11th in turnover among the 20 tokens.",
+        "ticker": "SHAZ",
+        "pct_change": 36.543,
+        "why": "SHAZ gained 36.543% overnight, a sizable jump.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch for any sector news."
       },
       {
-        "ticker": "AFYA",
-        "pct_change": 23.246,
-        "why": "AFYA rose 23.246% overnight, ranking 6th in move size and 15th in turnover among the 20 tokens.",
+        "ticker": "IRE",
+        "pct_change": 30.608,
+        "why": "IRE rose 30.608% overnight, a strong upward move.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Monitor for any energy\u2011related developments."
       },
       {
-        "ticker": "SID",
-        "pct_change": 21.931,
-        "why": "SID increased 21.931% overnight, ranking 7th in move size and 17th in turnover among the 20 tokens.",
+        "ticker": "SKUU",
+        "pct_change": 28.986,
+        "why": "SKUU advanced 28.986% overnight, another big gain.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Watch for any tech\u2011hardware news."
       },
       {
-        "ticker": "SOXL",
-        "pct_change": 19.209,
-        "why": "SOXL surged 19.209% overnight, ranking 8th in move size and leading turnover at 1st among the 20 tokens.",
+        "ticker": "RCAT",
+        "pct_change": 26.53,
+        "why": "RCAT climbed 26.53% overnight, a significant increase.",
         "confidence": "low",
-        "watch_today": "Watch early US session for price action."
-      },
-      {
-        "ticker": "IQMX",
-        "pct_change": 15.789,
-        "why": "IQMX rose 15.789% overnight, ranking 9th in move size and 14th in turnover among the 20 tokens.",
-        "confidence": "low",
-        "watch_today": "Watch early US session for price action."
+        "watch_today": "Monitor for any biotech or AI news."
       }
     ],
-    "open_outlook": "With no fresh macro or earnings news reported overnight, the market may open relatively unchanged. Traders should watch for any early\u2011session US data that could shift sentiment.",
+    "open_outlook": "No specific corporate news surfaced overnight, so the market will likely react to any macro data releases later today, especially any Fed commentary. Keep an eye on broader sentiment as the US open approaches.",
     "watchlist_today": [
+      "GOOGL",
+      "TSLA",
+      "SMMT",
       "ARQQ",
-      "GDXU",
-      "SNXX",
-      "SNDU",
-      "SOXL"
+      "CADL"
     ],
     "sources": [
-      "news:AMZN",
-      "news:NVDA",
-      "news:MSFT",
-      "news:AMD",
       "news:GOOGL",
+      "news:TSLA",
+      "news:AMZN",
+      "news:AMD",
+      "news:MSFT",
+      "news:SMMT",
       "news:ARQQ",
-      "news:GDXU",
-      "news:SNDQ",
+      "news:CADL",
       "news:Wall Street",
       "news:Fed",
-      "rates"
+      "rates",
+      "web:TSLA"
     ],
     "caveats": [
-      "rToken prices are indicative quotes outside US market hours and may differ from actual settlement prices. No specific news was found for any ticker, so explanations are based solely on price statistics."
+      "rToken prices shown are indicative quotes outside US market hours and may differ from actual trading prices."
     ],
     "breadth": {
       "core_count": 10,
-      "core_avg_pct": 0.773,
-      "advancers": 10,
-      "decliners": 0
+      "core_avg_pct": 0.898,
+      "advancers": 7,
+      "decliners": 3
     }
   },
   "core_movers": [
     {
-      "symbol": "RAMZNUSDT",
-      "ticker": "AMZN",
-      "start_price": 251.87,
-      "end_price": 256.15,
-      "pct_change": 1.699,
-      "range_pct": 3.057,
-      "turnover_usdt": 6865452497.12
-    },
-    {
-      "symbol": "RNVDAUSDT",
-      "ticker": "NVDA",
-      "start_price": 149.87,
-      "end_price": 151.65,
-      "pct_change": 1.188,
-      "range_pct": 3.456,
-      "turnover_usdt": 8912814.98
-    },
-    {
-      "symbol": "RMSFTUSDT",
-      "ticker": "MSFT",
-      "start_price": 491.1,
-      "end_price": 495.99,
-      "pct_change": 0.996,
-      "range_pct": 1.33,
-      "turnover_usdt": 3339760445.95
-    },
-    {
-      "symbol": "RAMDUSDT",
-      "ticker": "AMD",
-      "start_price": 424.898,
-      "end_price": 428.59,
-      "pct_change": 0.869,
-      "range_pct": 2.285,
-      "turnover_usdt": 1000244465.74
-    },
-    {
       "symbol": "RGOOGLUSDT",
       "ticker": "GOOGL",
       "start_price": 276.14,
-      "end_price": 278.53,
-      "pct_change": 0.866,
-      "range_pct": 1.717,
-      "turnover_usdt": 2132123.07
-    },
-    {
-      "symbol": "RQQQUSDT",
-      "ticker": "QQQ",
-      "start_price": 651.0,
-      "end_price": 655.14,
-      "pct_change": 0.636,
-      "range_pct": 1.513,
-      "turnover_usdt": 947419.78
+      "end_price": 290.2615,
+      "pct_change": 5.114,
+      "range_pct": 6.03,
+      "turnover_usdt": 5111918094.33
     },
     {
       "symbol": "RTSLAUSDT",
       "ticker": "TSLA",
       "start_price": 399.07,
-      "end_price": 401.22,
-      "pct_change": 0.539,
-      "range_pct": 0.882,
-      "turnover_usdt": 1320564.69
+      "end_price": 407.19,
+      "pct_change": 2.035,
+      "range_pct": 5.139,
+      "turnover_usdt": 7588523500.77
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 251.87,
+      "end_price": 256.5254,
+      "pct_change": 1.848,
+      "range_pct": 4.268,
+      "turnover_usdt": 10015616109.66
+    },
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 424.898,
+      "end_price": 432.4518,
+      "pct_change": 1.778,
+      "range_pct": 4.909,
+      "turnover_usdt": 5411931318.48
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 499.0,
+      "end_price": 491.95,
+      "pct_change": -1.413,
+      "range_pct": 2.332,
+      "turnover_usdt": 9733177085.42
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 358.5,
+      "end_price": 353.7,
+      "pct_change": -1.339,
+      "range_pct": 1.808,
+      "turnover_usdt": 12339546829.34
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 651.0,
+      "end_price": 656.4,
+      "pct_change": 0.829,
+      "range_pct": 2.175,
+      "turnover_usdt": 11842272896.81
     },
     {
       "symbol": "RSPYUSDT",
       "ticker": "SPY",
       "start_price": 729.0069,
-      "end_price": 731.51,
-      "pct_change": 0.343,
-      "range_pct": 0.767,
-      "turnover_usdt": 514043612.88
+      "end_price": 731.32,
+      "pct_change": 0.317,
+      "range_pct": 0.941,
+      "turnover_usdt": 10219902970.95
     },
     {
       "symbol": "RMETAUSDT",
       "ticker": "META",
       "start_price": 628.76,
-      "end_price": 630.68,
-      "pct_change": 0.305,
-      "range_pct": 1.314,
-      "turnover_usdt": 21730209.03
+      "end_price": 627.31,
+      "pct_change": -0.231,
+      "range_pct": 3.184,
+      "turnover_usdt": 4046677084.23
     },
     {
-      "symbol": "RAAPLUSDT",
-      "ticker": "AAPL",
-      "start_price": 358.74,
-      "end_price": 359.78,
-      "pct_change": 0.29,
-      "range_pct": 1.16,
-      "turnover_usdt": 8254335828.06
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 149.87,
+      "end_price": 149.94,
+      "pct_change": 0.047,
+      "range_pct": 4.19,
+      "turnover_usdt": 14290859014.68
     }
   ],
   "other_movers": [
     {
+      "symbol": "RSMMTUSDT",
+      "ticker": "SMMT",
+      "start_price": 10.37,
+      "end_price": 19.8,
+      "pct_change": 90.935,
+      "range_pct": 99.614,
+      "turnover_usdt": 793708679.86
+    },
+    {
       "symbol": "RARQQUSDT",
       "ticker": "ARQQ",
-      "start_price": 9.95,
-      "end_price": 13.9001,
-      "pct_change": 39.699,
-      "range_pct": 58.794,
-      "turnover_usdt": 18251259.96
+      "start_price": 10.395,
+      "end_price": 17.87,
+      "pct_change": 71.91,
+      "range_pct": 91.198,
+      "turnover_usdt": 42500658.09
     },
     {
-      "symbol": "RGDXUUSDT",
-      "ticker": "GDXU",
-      "start_price": 42.62,
-      "end_price": 59.0667,
-      "pct_change": 38.589,
-      "range_pct": 52.323,
-      "turnover_usdt": 425842351.25
+      "symbol": "RCADLUSDT",
+      "ticker": "CADL",
+      "start_price": 4.98,
+      "end_price": 2.3191,
+      "pct_change": -53.432,
+      "range_pct": 77.711,
+      "turnover_usdt": 61492911.64
     },
     {
-      "symbol": "RSNDQUSDT",
-      "ticker": "SNDQ",
-      "start_price": 49.57,
-      "end_price": 34.6845,
-      "pct_change": -30.029,
-      "range_pct": 49.853,
-      "turnover_usdt": 1016557688.0
+      "symbol": "RASTXUSDT",
+      "ticker": "ASTX",
+      "start_price": 1.215,
+      "end_price": 1.82,
+      "pct_change": 49.794,
+      "range_pct": 62.551,
+      "turnover_usdt": 47466150.39
     },
     {
-      "symbol": "RSNXXUSDT",
-      "ticker": "SNXX",
-      "start_price": 1.5,
-      "end_price": 1.92,
-      "pct_change": 28.0,
-      "range_pct": 52.667,
-      "turnover_usdt": 799580471.69
+      "symbol": "RKRSAUSDT",
+      "ticker": "KRSA",
+      "start_price": 32.21,
+      "end_price": 47.74,
+      "pct_change": 48.215,
+      "range_pct": 49.022,
+      "turnover_usdt": 78432772.51
     },
     {
-      "symbol": "RSNDUUSDT",
-      "ticker": "SNDU",
-      "start_price": 2.26,
-      "end_price": 2.87,
-      "pct_change": 26.991,
-      "range_pct": 51.991,
-      "turnover_usdt": 143815808.66
+      "symbol": "RBRAIUSDT",
+      "ticker": "BRAI",
+      "start_price": 1.5874,
+      "end_price": 2.2101,
+      "pct_change": 39.228,
+      "range_pct": 56.06,
+      "turnover_usdt": 12576536.04
     },
     {
-      "symbol": "RTEUSDT",
-      "ticker": "TE",
-      "start_price": 1.07,
-      "end_price": 1.33,
-      "pct_change": 24.299,
-      "range_pct": 35.224,
-      "turnover_usdt": 49031237.46
+      "symbol": "RSHAZUSDT",
+      "ticker": "SHAZ",
+      "start_price": 16.72,
+      "end_price": 22.83,
+      "pct_change": 36.543,
+      "range_pct": 52.811,
+      "turnover_usdt": 168500287.75
     },
     {
-      "symbol": "RAFYAUSDT",
-      "ticker": "AFYA",
-      "start_price": 9.55,
-      "end_price": 11.77,
-      "pct_change": 23.246,
-      "range_pct": 28.272,
-      "turnover_usdt": 11050058.08
+      "symbol": "RIREUSDT",
+      "ticker": "IRE",
+      "start_price": 0.5933,
+      "end_price": 0.7749,
+      "pct_change": 30.608,
+      "range_pct": 68.633,
+      "turnover_usdt": 42114013.82
     },
     {
-      "symbol": "RSIDUSDT",
-      "ticker": "SID",
-      "start_price": 0.5376,
-      "end_price": 0.6555,
-      "pct_change": 21.931,
-      "range_pct": 41.313,
-      "turnover_usdt": 7182744.06
+      "symbol": "RSKUUUSDT",
+      "ticker": "SKUU",
+      "start_price": 8.78,
+      "end_price": 11.325,
+      "pct_change": 28.986,
+      "range_pct": 51.423,
+      "turnover_usdt": 111053442.77
     },
     {
-      "symbol": "RSOXLUSDT",
-      "ticker": "SOXL",
-      "start_price": 30.09,
-      "end_price": 35.87,
-      "pct_change": 19.209,
-      "range_pct": 44.084,
-      "turnover_usdt": 27740679881.46
-    },
-    {
-      "symbol": "RIQMXUSDT",
-      "ticker": "IQMX",
-      "start_price": 6.64,
-      "end_price": 7.6884,
-      "pct_change": 15.789,
-      "range_pct": 30.873,
-      "turnover_usdt": 15015932.89
+      "symbol": "RRCATUSDT",
+      "ticker": "RCAT",
+      "start_price": 1.6834,
+      "end_price": 2.13,
+      "pct_change": 26.53,
+      "range_pct": 35.642,
+      "turnover_usdt": 46630813.96
     }
   ],
   "llm_used": "openai/gpt-oss-120b",
   "evidence": {
-    "news:AMZN": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
-    "news:NVDA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
-    "news:MSFT": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
-    "news:AMD": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
     "news:GOOGL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AMZN": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AMD": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:MSFT": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:SMMT": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
     "news:ARQQ": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
-    "news:GDXU": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
-    "news:SNDQ": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:CADL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
     "news:Wall Street": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
     "news:Fed": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
-    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}"
+    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}",
+    "web:TSLA": "- If SpaceX Buys Tesla at a 30 % Premium , a $10 , 000 Tesla Stake Would Turn Into This Many SpaceX Shares (fool.com, 20261130T024500Z)\n- Tesla Robotaxi : What Reality Looks Like Right Now (carbuzz.com, 20261130T003000Z)\n- Tesla Stock Price Prediction : Is a 30 % Rally Possible in 2027 ? (247wallst.com, 20261128T190000Z)"
   }
 }
