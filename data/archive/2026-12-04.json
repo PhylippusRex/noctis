@@ -1,0 +1,383 @@
+{
+  "generated_at": "2026-12-04T05:44:24.522451+00:00",
+  "window_hours": 8,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "SOXL tumbles 15.3% as tech\u2011heavy tokens slide",
+    "mood": "risk-off",
+    "summary": "All ten core US equity tokens posted declines, pulling the market lower. Tech giants AMD, NVDA and the Nasdaq\u2011linked QQQ fell between 2% and 6%, while leveraged tech ETF SOXL plunged over 15%. Defensive and crypto\u2011linked tokens were mixed, with MSTZ and BTCZ posting double\u2011digit gains. The breadth indicates a risk\u2011off tone heading into the US open.",
+    "macro_context": [
+      {
+        "title": "US rates unchanged",
+        "detail": "No new rate announcements were reported overnight and the yield curve remains non\u2011inverted."
+      },
+      {
+        "title": "Fed commentary absent",
+        "detail": "No Fed\u2011related news surfaced in the overnight window."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "AMD",
+        "pct_change": -6.174,
+        "why": "AMD fell 6.174% overnight, in line with the broader decline across core US equity tokens where all ten core names posted losses.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": -4.899,
+        "why": "NVDA declined 4.899% overnight, matching the overall pull\u2011back in core equities.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": -2.723,
+        "why": "TSLA slipped 2.723% overnight, tracking the general downtrend in the core basket.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": -2.404,
+        "why": "QQQ dropped 2.404% overnight, reflecting the broader weakness in the Nasdaq\u2011linked index.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "GOOGL",
+        "pct_change": -2.362,
+        "why": "GOOGL declined 2.362% overnight, matching the general pull\u2011back in tech stocks.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "META",
+        "pct_change": -2.039,
+        "why": "META fell 2.039% overnight, part of the uniform decline among core US equity tokens.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": -1.901,
+        "why": "AMZN slipped 1.901% overnight, consistent with the overall down\u2011move in the core basket.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": -1.776,
+        "why": "MSFT fell 1.776% overnight, echoing the broad decline across core equities.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": -1.154,
+        "why": "SPY declined 1.154% overnight, aligning with the full\u2011decline breadth of the core set.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": -0.479,
+        "why": "AAPL slipped 0.479% overnight, the smallest loss among core tokens but still down in a market where all core names fell.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "SOXL",
+        "pct_change": -15.309,
+        "why": "SOXL plunged 15.309% overnight, the sharpest fall among all tokens, mirroring the risk\u2011off sentiment in leveraged tech products.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "IONX",
+        "pct_change": -10.78,
+        "why": "IONX dropped 10.78% overnight, a steep decline consistent with the overall sell\u2011off in high\u2011beta leveraged assets.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "SNDK",
+        "pct_change": -9.742,
+        "why": "SNDK fell 9.742% overnight, joining the group of heavily pressured tech\u2011related tokens.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "MSTZ",
+        "pct_change": 9.506,
+        "why": "MSTZ rose 9.506% overnight, the top gainer among the set, standing out amid a broadly negative environment.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "BTCZ",
+        "pct_change": 9.177,
+        "why": "BTCZ gained 9.177% overnight, posting the second\u2011largest rise despite the overall market weakness.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "MSTU",
+        "pct_change": -8.097,
+        "why": "MSTU slipped 8.097% overnight, reflecting the broad decline in leveraged semiconductor plays.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "BITX",
+        "pct_change": -7.856,
+        "why": "BITX fell 7.856% overnight, in line with the general downward pressure on crypto\u2011linked tokens.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "MRVL",
+        "pct_change": -7.248,
+        "why": "MRVL dropped 7.248% overnight, mirroring the sell\u2011off across semiconductor\u2011related assets.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "CONL",
+        "pct_change": -7.042,
+        "why": "CONL declined 7.042% overnight, consistent with the overall bearish trend.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      },
+      {
+        "ticker": "MU",
+        "pct_change": -6.173,
+        "why": "MU fell 6.173% overnight, tracking the widespread declines in core semiconductor stocks.",
+        "confidence": "low",
+        "watch_today": "Watch at US open"
+      }
+    ],
+    "open_outlook": "With no positive catalyst and a full\u2011decline breadth, the 9:30\u202fET open is likely to be lower, especially for tech\u2011heavy names. Keep an eye on any Fed commentary later in the morning that could shift sentiment.",
+    "watchlist_today": [
+      "SOXL",
+      "MSTZ",
+      "BTCZ",
+      "IONX",
+      "SNDK"
+    ],
+    "sources": [
+      "rates",
+      "Wall Street",
+      "Fed"
+    ],
+    "caveats": [
+      "rToken prices are indicative quotes outside US market hours and may differ from spot prices when the market opens.",
+      "Percent changes reflect the last 8\u2011hour overnight window and are not forward\u2011looking."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": -2.591,
+      "advancers": 0,
+      "decliners": 10
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 490.885,
+      "end_price": 460.58,
+      "pct_change": -6.174,
+      "range_pct": 9.029,
+      "turnover_usdt": 169019238.87
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 150.45,
+      "end_price": 143.08,
+      "pct_change": -4.899,
+      "range_pct": 5.331,
+      "turnover_usdt": 690158616.31
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 424.46,
+      "end_price": 412.9,
+      "pct_change": -2.723,
+      "range_pct": 2.888,
+      "turnover_usdt": 457489412.08
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 672.15,
+      "end_price": 655.99,
+      "pct_change": -2.404,
+      "range_pct": 2.772,
+      "turnover_usdt": 1563118370.7
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 291.568,
+      "end_price": 284.68,
+      "pct_change": -2.362,
+      "range_pct": 2.692,
+      "turnover_usdt": 86664623.44
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 627.5125,
+      "end_price": 614.72,
+      "pct_change": -2.039,
+      "range_pct": 2.343,
+      "turnover_usdt": 83970956.74
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 258.6985,
+      "end_price": 253.78,
+      "pct_change": -1.901,
+      "range_pct": 2.377,
+      "turnover_usdt": 58321667.34
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 467.2376,
+      "end_price": 458.94,
+      "pct_change": -1.776,
+      "range_pct": 2.437,
+      "turnover_usdt": 84961242.3
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 738.7385,
+      "end_price": 730.21,
+      "pct_change": -1.154,
+      "range_pct": 1.275,
+      "turnover_usdt": 855361897.26
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 346.58,
+      "end_price": 344.92,
+      "pct_change": -0.479,
+      "range_pct": 0.917,
+      "turnover_usdt": 176933688.27
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RSOXLUSDT",
+      "ticker": "SOXL",
+      "start_price": 47.62,
+      "end_price": 40.33,
+      "pct_change": -15.309,
+      "range_pct": 20.286,
+      "turnover_usdt": 1182183511.86
+    },
+    {
+      "symbol": "RIONXUSDT",
+      "ticker": "IONX",
+      "start_price": 12.43,
+      "end_price": 11.09,
+      "pct_change": -10.78,
+      "range_pct": 18.343,
+      "turnover_usdt": 2045903.21
+    },
+    {
+      "symbol": "RSNDKUSDT",
+      "ticker": "SNDK",
+      "start_price": 105.01,
+      "end_price": 94.78,
+      "pct_change": -9.742,
+      "range_pct": 12.389,
+      "turnover_usdt": 798501398.51
+    },
+    {
+      "symbol": "RMSTZUSDT",
+      "ticker": "MSTZ",
+      "start_price": 8.0361,
+      "end_price": 8.8,
+      "pct_change": 9.506,
+      "range_pct": 12.319,
+      "turnover_usdt": 13586529.41
+    },
+    {
+      "symbol": "RBTCZUSDT",
+      "ticker": "BTCZ",
+      "start_price": 6.32,
+      "end_price": 6.9,
+      "pct_change": 9.177,
+      "range_pct": 11.076,
+      "turnover_usdt": 1446626.67
+    },
+    {
+      "symbol": "RMSTUUSDT",
+      "ticker": "MSTU",
+      "start_price": 7.41,
+      "end_price": 6.81,
+      "pct_change": -8.097,
+      "range_pct": 10.931,
+      "turnover_usdt": 10271498.48
+    },
+    {
+      "symbol": "RBITXUSDT",
+      "ticker": "BITX",
+      "start_price": 7.51,
+      "end_price": 6.92,
+      "pct_change": -7.856,
+      "range_pct": 10.786,
+      "turnover_usdt": 24149687.0
+    },
+    {
+      "symbol": "RMRVLUSDT",
+      "ticker": "MRVL",
+      "start_price": 162.53,
+      "end_price": 150.75,
+      "pct_change": -7.248,
+      "range_pct": 9.149,
+      "turnover_usdt": 74303234.27
+    },
+    {
+      "symbol": "RCONLUSDT",
+      "ticker": "CONL",
+      "start_price": 1.42,
+      "end_price": 1.32,
+      "pct_change": -7.042,
+      "range_pct": 9.859,
+      "turnover_usdt": 2845321.28
+    },
+    {
+      "symbol": "RMUUSDT",
+      "ticker": "MU",
+      "start_price": 765.2487,
+      "end_price": 718.01,
+      "pct_change": -6.173,
+      "range_pct": 9.53,
+      "turnover_usdt": 805834660.41
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:AMD": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:NVDA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:QQQ": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:GOOGL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:SOXL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:IONX": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:SNDK": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}"
+  }
+}
