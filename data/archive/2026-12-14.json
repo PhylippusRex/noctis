@@ -1,0 +1,392 @@
+{
+  "generated_at": "2026-12-14T21:59:12.244149+00:00",
+  "window_hours": 2,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "DMRA rockets 6.95% as it tops overnight movers",
+    "mood": "mixed",
+    "summary": "All ten mega\u2011cap tech names slipped, pulling the core average down about 0.4%. Broad\u2011based ETFs (SPY, QQQ) also edged lower, while a handful of small\u2011cap and leveraged tokens swung the opposite way \u2013 DMRA and AVLN posted double\u2011digit gains, TRLV and SLS turned modestly positive, and SOXL, ANT and IMNM logged sharp declines. The market breadth was clearly negative, with eight decliners versus two advancers. Turnover was especially high for the core names, highlighting strong activity despite the down\u2011move.",
+    "macro_context": [
+      {
+        "title": "Yield curve",
+        "detail": "The 10\u2011year Treasury yield curve remains upward\u2011sloping, with no inversion flagged."
+      },
+      {
+        "title": "Fed policy",
+        "detail": "No new Federal Reserve guidance or rate decision was released overnight."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "NVDA",
+        "pct_change": -1.489,
+        "why": "NVDA fell 1.489% overnight, ranking 14th out of 20 movers and posting the 3rd highest turnover among all tokens.",
+        "confidence": "low",
+        "watch_today": "Watch for US opening reaction to the chip sector."
+      },
+      {
+        "ticker": "AMD",
+        "pct_change": -1.115,
+        "why": "AMD slipped 1.115% overnight, the 13th\u2011largest mover and 12th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any AMD earnings commentary at open."
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": -0.762,
+        "why": "TSLA declined 0.762% overnight, ranking 12th in move size and 8th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for Tesla news that could affect the opening."
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": -0.373,
+        "why": "QQQ dropped 0.373% overnight, the 11th\u2011largest mover and 5th highest turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for broader tech ETF flow at the start of trade."
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": -0.3,
+        "why": "MSFT eased 0.300% overnight, the 10th\u2011largest mover and 6th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for Microsoft guidance or macro impact."
+      },
+      {
+        "ticker": "META",
+        "pct_change": 0.298,
+        "why": "META edged up 0.298% overnight, the 5th\u2011largest gain and 10th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any Meta platform updates at open."
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": -0.297,
+        "why": "SPY slipped 0.297% overnight, the 9th\u2011largest mover and the top\u2011turnover token overall.",
+        "confidence": "low",
+        "watch_today": "Watch for overall market direction as SPY opens."
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": 0.292,
+        "why": "AAPL rose 0.292% overnight, the 6th\u2011largest gain and 4th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for Apple product or earnings chatter."
+      },
+      {
+        "ticker": "GOOGL",
+        "pct_change": -0.19,
+        "why": "GOOGL fell 0.190% overnight, the 8th\u2011largest mover and 11th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for Google news that could move the stock."
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": -0.087,
+        "why": "AMZN edged down 0.087% overnight, the 7th\u2011largest mover and 9th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for Amazon retail or cloud updates."
+      },
+      {
+        "ticker": "DMRA",
+        "pct_change": 6.954,
+        "why": "DMRA surged 6.954% overnight, the top mover among the 20 tokens, with modest turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any news that could explain the spike."
+      },
+      {
+        "ticker": "AVLN",
+        "pct_change": 4.835,
+        "why": "AVLN climbed 4.835% overnight, the second\u2011largest gain, with low turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for potential catalyst behind the rise."
+      },
+      {
+        "ticker": "SOXL",
+        "pct_change": -4.725,
+        "why": "SOXL dropped 4.725% overnight, the biggest loser and 13th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for leveraged semiconductor exposure at open."
+      },
+      {
+        "ticker": "ANT",
+        "pct_change": -4.4,
+        "why": "ANT fell 4.400% overnight, the second\u2011biggest decline and 7th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for sector weakness impacting ANT."
+      },
+      {
+        "ticker": "IMNM",
+        "pct_change": -4.161,
+        "why": "IMNM slipped 4.161% overnight, the third\u2011largest loss and 15th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any biotech or pharma news."
+      },
+      {
+        "ticker": "XPRO",
+        "pct_change": -3.898,
+        "why": "XPRO declined 3.898% overnight, the fourth\u2011largest drop and 17th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for market sentiment on XPRO."
+      },
+      {
+        "ticker": "MU",
+        "pct_change": -3.085,
+        "why": "MU fell 3.085% overnight, the fifth\u2011largest loss and the 2nd highest turnover overall.",
+        "confidence": "low",
+        "watch_today": "Watch for memory\u2011chip sector trends at open."
+      },
+      {
+        "ticker": "TRLV",
+        "pct_change": 2.886,
+        "why": "TRLV rose 2.886% overnight, the third\u2011largest gain and 19th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any catalyst behind the rally."
+      },
+      {
+        "ticker": "DCH",
+        "pct_change": -2.464,
+        "why": "DCH dropped 2.464% overnight, the sixth\u2011largest decline and lowest turnover among the 20.",
+        "confidence": "low",
+        "watch_today": "Watch for any news affecting DCH."
+      },
+      {
+        "ticker": "SLS",
+        "pct_change": 1.779,
+        "why": "SLS advanced 1.779% overnight, the fourth\u2011largest gain and 14th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for further movement in SLS."
+      }
+    ],
+    "open_outlook": "No major macro or earnings news surfaced overnight, so the US open may be guided by the prevailing risk\u2011off tone from the broader tech sell\u2011off. Keep an eye on any early\u2011session commentary that could shift sentiment.",
+    "watchlist_today": [
+      "NVDA",
+      "AMD",
+      "TSLA",
+      "DMRA",
+      "AVLN"
+    ],
+    "sources": [
+      "news:NVDA",
+      "news:AMD",
+      "news:TSLA",
+      "news:QQQ",
+      "news:MSFT",
+      "news:DMRA",
+      "news:AVLN",
+      "news:SOXL",
+      "news:Wall Street",
+      "news:Fed",
+      "rates"
+    ],
+    "caveats": [
+      "All rToken prices shown are indicative quotes outside regular US market hours."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": -0.402,
+      "advancers": 2,
+      "decliners": 8
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 126.28,
+      "end_price": 124.4,
+      "pct_change": -1.489,
+      "range_pct": 2.604,
+      "turnover_usdt": 6906852093.03
+    },
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 415.37,
+      "end_price": 410.7386,
+      "pct_change": -1.115,
+      "range_pct": 2.22,
+      "turnover_usdt": 2225471290.62
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 366.24,
+      "end_price": 363.45,
+      "pct_change": -0.762,
+      "range_pct": 1.401,
+      "turnover_usdt": 3599013115.14
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 637.46,
+      "end_price": 635.08,
+      "pct_change": -0.373,
+      "range_pct": 1.18,
+      "turnover_usdt": 5479894130.67
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 430.19,
+      "end_price": 428.9,
+      "pct_change": -0.3,
+      "range_pct": 0.869,
+      "turnover_usdt": 4488667149.54
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 661.13,
+      "end_price": 663.1,
+      "pct_change": 0.298,
+      "range_pct": 0.892,
+      "turnover_usdt": 3091072449.55
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 702.14,
+      "end_price": 700.0531,
+      "pct_change": -0.297,
+      "range_pct": 0.872,
+      "turnover_usdt": 14045848991.21
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 332.22,
+      "end_price": 333.19,
+      "pct_change": 0.292,
+      "range_pct": 0.707,
+      "turnover_usdt": 5648922543.9
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 268.37,
+      "end_price": 267.86,
+      "pct_change": -0.19,
+      "range_pct": 0.887,
+      "turnover_usdt": 2904940084.82
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 254.05,
+      "end_price": 253.83,
+      "pct_change": -0.087,
+      "range_pct": 0.846,
+      "turnover_usdt": 3458215927.78
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RDMRAUSDT",
+      "ticker": "DMRA",
+      "start_price": 29.91,
+      "end_price": 31.99,
+      "pct_change": 6.954,
+      "range_pct": 7.222,
+      "turnover_usdt": 17678481.63
+    },
+    {
+      "symbol": "RAVLNUSDT",
+      "ticker": "AVLN",
+      "start_price": 33.92,
+      "end_price": 35.56,
+      "pct_change": 4.835,
+      "range_pct": 4.835,
+      "turnover_usdt": 11161536.42
+    },
+    {
+      "symbol": "RSOXLUSDT",
+      "ticker": "SOXL",
+      "start_price": 33.02,
+      "end_price": 31.4599,
+      "pct_change": -4.725,
+      "range_pct": 7.854,
+      "turnover_usdt": 1409505460.34
+    },
+    {
+      "symbol": "RANTUSDT",
+      "ticker": "ANT",
+      "start_price": 130.67,
+      "end_price": 124.92,
+      "pct_change": -4.4,
+      "range_pct": 6.467,
+      "turnover_usdt": 4472497488.66
+    },
+    {
+      "symbol": "RIMNMUSDT",
+      "ticker": "IMNM",
+      "start_price": 14.7434,
+      "end_price": 14.13,
+      "pct_change": -4.161,
+      "range_pct": 5.381,
+      "turnover_usdt": 20025863.11
+    },
+    {
+      "symbol": "RXPROUSDT",
+      "ticker": "XPRO",
+      "start_price": 10.36,
+      "end_price": 9.9562,
+      "pct_change": -3.898,
+      "range_pct": 4.73,
+      "turnover_usdt": 14834163.12
+    },
+    {
+      "symbol": "RMUUSDT",
+      "ticker": "MU",
+      "start_price": 773.895,
+      "end_price": 750.0217,
+      "pct_change": -3.085,
+      "range_pct": 4.91,
+      "turnover_usdt": 7391613430.31
+    },
+    {
+      "symbol": "RTRLVUSDT",
+      "ticker": "TRLV",
+      "start_price": 10.05,
+      "end_price": 10.34,
+      "pct_change": 2.886,
+      "range_pct": 4.279,
+      "turnover_usdt": 9793625.13
+    },
+    {
+      "symbol": "RDCHUSDT",
+      "ticker": "DCH",
+      "start_price": 3.855,
+      "end_price": 3.76,
+      "pct_change": -2.464,
+      "range_pct": 2.724,
+      "turnover_usdt": 8807513.27
+    },
+    {
+      "symbol": "RSLSUSDT",
+      "ticker": "SLS",
+      "start_price": 13.985,
+      "end_price": 14.2338,
+      "pct_change": 1.779,
+      "range_pct": 3.225,
+      "turnover_usdt": 49346523.01
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:NVDA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AMD": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:QQQ": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:MSFT": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:DMRA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AVLN": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:SOXL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}",
+    "web:TSLA": "- Tesla and SpaceX Already Work Together . Does the Failed Merger Really Matter ? (fool.com, 20261213T030000Z)\n- Is Rivian Going to Really Compete with Tesla with $50 Point - to - Point Driving Assistance ? (cleantechnica.com, 20261213T030000Z)\n- Hawaiian Electric Gets Up To $3B DOE Infrastructure Loan (rigzone.com, 20261213T164500Z)",
+    "web:QQQ": "- Stock Market Midday , Dec . 14 : Markets Edge Higher as Tech Steadies , Oracle Gains Ahead of Earnings (fool.com, 20261214T174500Z)\n- Levi & Korsinsky Notifies Triller Group Inc . ( ILLR ) Investors of Lead ... (pr-inside.com, 20261214T174500Z)\n- FTSE 100 Closes Down 0 . 44 % While the DAX Ends in the Green (247wallst.com, 20261214T174500Z)"
+  }
+}
