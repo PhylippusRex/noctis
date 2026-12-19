@@ -1,0 +1,388 @@
+{
+  "generated_at": "2026-12-19T10:28:22.271744+00:00",
+  "window_hours": 13,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "YSS surges 34.4% overnight as small\u2011cap tokens rally, while mega\u2011cap tech stocks nudge higher",
+    "mood": "mixed",
+    "summary": "All ten mega\u2011cap tech tickers (GOOGL, AMZN, AAPL, MSFT, TSLA, NVDA, SPY, QQQ, AMD, META) posted modest gains, with nine advancers and one decliner, indicating broad strength. The core average rise was 0.42%, slightly above the market\u2019s overall advance. In contrast, a cluster of niche tokens (YSS, IEP, IONX, ARQQ, PARA, SATL, BRUN, RGTI, IRE, SIND) posted explosive double\u2011digit jumps, widening the move\u2019s breadth. The overall picture points to a risk\u2011on tone heading into the US open.",
+    "macro_context": [
+      {
+        "title": "Fed policy unchanged",
+        "detail": "No new interest\u2011rate guidance was released; the Fed funds target remained steady."
+      },
+      {
+        "title": "Yield curve status",
+        "detail": "The yield curve is not inverted, indicating a neutral rate environment."
+      },
+      {
+        "title": "No major economic releases",
+        "detail": "There were no significant macro data releases overnight."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "GOOGL",
+        "pct_change": 0.87,
+        "why": "Advanced 0.87% overnight, ranking 11th in move magnitude and 7th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": 0.782,
+        "why": "Advanced 0.78% overnight, ranking 12th in move magnitude and 2nd in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": 0.781,
+        "why": "Advanced 0.78% overnight, ranking 13th in move magnitude and 9th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": 0.506,
+        "why": "Advanced 0.51% overnight, ranking 14th in move magnitude and 1st in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": 0.369,
+        "why": "Advanced 0.37% overnight, ranking 15th in move magnitude and 11th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": 0.334,
+        "why": "Advanced 0.33% overnight, ranking 16th in move magnitude and 6th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": 0.316,
+        "why": "Advanced 0.32% overnight, ranking 17th in move magnitude and 4th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": 0.221,
+        "why": "Advanced 0.22% overnight, ranking 18th in move magnitude and 5th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "AMD",
+        "pct_change": -0.082,
+        "why": "Declined 0.08% overnight, ranking 20th in move magnitude and 10th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for reversal potential"
+      },
+      {
+        "ticker": "META",
+        "pct_change": 0.078,
+        "why": "Advanced 0.08% overnight, ranking 19th in move magnitude and 3rd in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation after US open"
+      },
+      {
+        "ticker": "YSS",
+        "pct_change": 34.448,
+        "why": "Surged 34.45% overnight, ranking 1st in move magnitude and 15th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "IEP",
+        "pct_change": 31.429,
+        "why": "Surged 31.43% overnight, ranking 2nd in move magnitude and 18th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "IONX",
+        "pct_change": 28.342,
+        "why": "Surged 28.34% overnight, ranking 3rd in move magnitude and 13th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "ARQQ",
+        "pct_change": 27.829,
+        "why": "Surged 27.83% overnight, ranking 4th in move magnitude and 12th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "PARA",
+        "pct_change": 26.751,
+        "why": "Surged 26.75% overnight, ranking 5th in move magnitude and 20th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "SATL",
+        "pct_change": 26.454,
+        "why": "Surged 26.45% overnight, ranking 6th in move magnitude and 16th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "BRUN",
+        "pct_change": 23.036,
+        "why": "Surged 23.04% overnight, ranking 7th in move magnitude and 17th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "RGTI",
+        "pct_change": 22.394,
+        "why": "Surged 22.39% overnight, ranking 8th in move magnitude and 8th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "IRE",
+        "pct_change": 21.818,
+        "why": "Surged 21.82% overnight, ranking 9th in move magnitude and 19th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      },
+      {
+        "ticker": "SIND",
+        "pct_change": 21.595,
+        "why": "Surged 21.60% overnight, ranking 10th in move magnitude and 14th in turnover among 20 tickers.",
+        "confidence": "low",
+        "watch_today": "Monitor volatility and liquidity"
+      }
+    ],
+    "open_outlook": "With no fresh macro or corporate news overnight, markets will likely price in existing fundamentals. Keep an eye on US macro releases and earnings cues at the open.",
+    "watchlist_today": [
+      "GOOGL",
+      "AMZN",
+      "AAPL",
+      "MSFT",
+      "TSLA"
+    ],
+    "sources": [
+      "research rates",
+      "research news:Wall Street",
+      "research news:Fed",
+      "research web:TSLA"
+    ],
+    "caveats": [
+      "All rToken prices are indicative quotes outside US market hours; actual trading may differ once the US session opens."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": 0.417,
+      "advancers": 9,
+      "decliners": 1
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 282.76,
+      "end_price": 285.22,
+      "pct_change": 0.87,
+      "range_pct": 0.874,
+      "turnover_usdt": 641585775.95
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 264.74,
+      "end_price": 266.81,
+      "pct_change": 0.782,
+      "range_pct": 1.031,
+      "turnover_usdt": 12515963296.77
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 337.98,
+      "end_price": 340.62,
+      "pct_change": 0.781,
+      "range_pct": 0.947,
+      "turnover_usdt": 286287430.28
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 452.74,
+      "end_price": 455.03,
+      "pct_change": 0.506,
+      "range_pct": 1.131,
+      "turnover_usdt": 16591082254.22
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 393.06,
+      "end_price": 394.51,
+      "pct_change": 0.369,
+      "range_pct": 1.018,
+      "turnover_usdt": 99956048.91
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 140.76,
+      "end_price": 141.23,
+      "pct_change": 0.334,
+      "range_pct": 0.874,
+      "turnover_usdt": 784140955.37
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 727.16,
+      "end_price": 729.46,
+      "pct_change": 0.316,
+      "range_pct": 0.809,
+      "turnover_usdt": 1343243387.88
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 677.6893,
+      "end_price": 679.19,
+      "pct_change": 0.221,
+      "range_pct": 0.409,
+      "turnover_usdt": 1191099417.37
+    },
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 512.74,
+      "end_price": 512.32,
+      "pct_change": -0.082,
+      "range_pct": 0.608,
+      "turnover_usdt": 131160566.61
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 714.12,
+      "end_price": 714.68,
+      "pct_change": 0.078,
+      "range_pct": 0.912,
+      "turnover_usdt": 8051187732.83
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RYSSUSDT",
+      "ticker": "YSS",
+      "start_price": 2.99,
+      "end_price": 4.02,
+      "pct_change": 34.448,
+      "range_pct": 43.813,
+      "turnover_usdt": 41014242.43
+    },
+    {
+      "symbol": "RIEPUSDT",
+      "ticker": "IEP",
+      "start_price": 2.1,
+      "end_price": 2.76,
+      "pct_change": 31.429,
+      "range_pct": 32.381,
+      "turnover_usdt": 18546832.39
+    },
+    {
+      "symbol": "RIONXUSDT",
+      "ticker": "IONX",
+      "start_price": 10.69,
+      "end_price": 13.7198,
+      "pct_change": 28.342,
+      "range_pct": 31.151,
+      "turnover_usdt": 50298893.74
+    },
+    {
+      "symbol": "RARQQUSDT",
+      "ticker": "ARQQ",
+      "start_price": 16.35,
+      "end_price": 20.9,
+      "pct_change": 27.829,
+      "range_pct": 32.407,
+      "turnover_usdt": 88148501.57
+    },
+    {
+      "symbol": "RPARAUSDT",
+      "ticker": "PARA",
+      "start_price": 1.662,
+      "end_price": 2.1066,
+      "pct_change": 26.751,
+      "range_pct": 48.135,
+      "turnover_usdt": 3021937.5
+    },
+    {
+      "symbol": "RSATLUSDT",
+      "ticker": "SATL",
+      "start_price": 2.2696,
+      "end_price": 2.87,
+      "pct_change": 26.454,
+      "range_pct": 29.961,
+      "turnover_usdt": 37427325.56
+    },
+    {
+      "symbol": "RBRUNUSDT",
+      "ticker": "BRUN",
+      "start_price": 3.8119,
+      "end_price": 4.69,
+      "pct_change": 23.036,
+      "range_pct": 25.709,
+      "turnover_usdt": 32205467.01
+    },
+    {
+      "symbol": "RRGTIUSDT",
+      "ticker": "RGTI",
+      "start_price": 11.045,
+      "end_price": 13.5184,
+      "pct_change": 22.394,
+      "range_pct": 26.256,
+      "turnover_usdt": 468760970.69
+    },
+    {
+      "symbol": "RIREUSDT",
+      "ticker": "IRE",
+      "start_price": 0.55,
+      "end_price": 0.67,
+      "pct_change": 21.818,
+      "range_pct": 25.691,
+      "turnover_usdt": 8344384.25
+    },
+    {
+      "symbol": "RSINDUSDT",
+      "ticker": "SIND",
+      "start_price": 10.28,
+      "end_price": 12.5,
+      "pct_change": 21.595,
+      "range_pct": 27.338,
+      "turnover_usdt": 48574143.69
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:GOOGL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AMZN": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AAPL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:MSFT": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:YSS": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:IEP": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:IONX": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}",
+    "web:TSLA": "- Huntington Park official charged in $9M pool theft to be sworn in (latimes.com, 20261219T010000Z)\n- Rihanna describes harrowing moments of LA . home shooting \u2013 NBC10 Philadelphia (nbcphiladelphia.com, 20261219T010000Z)"
+  }
+}
