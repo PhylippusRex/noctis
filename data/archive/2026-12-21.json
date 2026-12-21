@@ -1,0 +1,374 @@
+{
+  "generated_at": "2026-12-21T12:36:52.277705+00:00",
+  "window_hours": 63,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "ORCX jumps 29.9% as small\u2011cap volatility spikes",
+    "mood": "risk-on",
+    "summary": "All mega\u2011cap tech names (META, GOOGL, MSFT, AMZN, AAPL) posted solid gains of 2\u20114% overnight, nudging the SPY and QQQ modestly higher. Meanwhile a handful of non\u2011core tokens saw extreme moves \u2013 ORCX +30%, TSAT +20%, XPEV +20% on the upside and TOP -32%, DFH -27%, VKTX -20% on the downside. Breadth was narrow: 9 advancers vs 1 decliner among the core set, but the overall market showed a mixed risk tone.",
+    "macro_context": [
+      {
+        "title": "U.S. rates unchanged",
+        "detail": "Treasury yields held steady and the yield curve remains not inverted, indicating no immediate monetary surprise."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "META",
+        "pct_change": 4.221,
+        "why": "META rose 4.221% overnight, ranking 7th in magnitude and 4th in turnover among all tickers.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "GOOGL",
+        "pct_change": 3.845,
+        "why": "GOOGL climbed 3.845% overnight, ranking 8th in move size and 5th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": 3.756,
+        "why": "MSFT gained 3.756% overnight, ranking 9th in move size and 2nd in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": 3.117,
+        "why": "AMZN advanced 3.117% overnight, ranking 10th in move size and 3rd in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": 2.183,
+        "why": "AAPL rose 2.183% overnight, ranking 11th in move size and topping turnover at 1st.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": 1.883,
+        "why": "TSLA increased 1.883% overnight, ranking 12th in move size and 13th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": 1.839,
+        "why": "NVDA edged up 1.839% overnight, ranking 13th in move size and 7th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued momentum into the US open."
+      },
+      {
+        "ticker": "AMD",
+        "pct_change": -0.737,
+        "why": "AMD slipped 0.737% overnight, ranking 16th in move size and 6th in turnover.",
+        "confidence": "low",
+        "watch_today": "Monitor for potential reversal after the decline."
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": 0.517,
+        "why": "SPY rose 0.517% overnight, ranking 14th in move size and 9th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for alignment with the core tech rally."
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": 0.211,
+        "why": "QQQ gained 0.211% overnight, ranking 15th in move size and 8th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for alignment with the core tech rally."
+      },
+      {
+        "ticker": "TOP",
+        "pct_change": -32.461,
+        "why": "TOP plunged 32.461% overnight, the largest decline and 20th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any rebound signals."
+      },
+      {
+        "ticker": "ORCX",
+        "pct_change": 29.9,
+        "why": "ORCX surged 29.9% overnight, the top mover and 18th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continuation of the breakout."
+      },
+      {
+        "ticker": "DFH",
+        "pct_change": -26.957,
+        "why": "DFH dropped 26.957% overnight, ranking 19th in move size and 19th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any stabilization."
+      },
+      {
+        "ticker": "TSAT",
+        "pct_change": 20.364,
+        "why": "TSAT jumped 20.364% overnight, the second\u2011largest gain and 17th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for sustained upside."
+      },
+      {
+        "ticker": "VKTX",
+        "pct_change": -20.04,
+        "why": "VKTX fell 20.04% overnight, ranking 18th in move size and 12th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any rebound."
+      },
+      {
+        "ticker": "XPEV",
+        "pct_change": 19.71,
+        "why": "XPEV rose 19.71% overnight, ranking 3rd in move size and 15th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued strength."
+      },
+      {
+        "ticker": "BIPC",
+        "pct_change": 12.547,
+        "why": "BIPC increased 12.547% overnight, ranking 4th in move size and 10th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for further upside."
+      },
+      {
+        "ticker": "PONY",
+        "pct_change": 12.323,
+        "why": "PONY climbed 12.323% overnight, ranking 5th in move size and topping turnover at 20th.",
+        "confidence": "low",
+        "watch_today": "Watch for further upside."
+      },
+      {
+        "ticker": "RCUS",
+        "pct_change": -11.496,
+        "why": "RCUS slipped 11.496% overnight, ranking 17th in move size and 14th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any bounce."
+      },
+      {
+        "ticker": "KORU",
+        "pct_change": 11.264,
+        "why": "KORU rose 11.264% overnight, ranking 6th in move size and 11th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for continued rally."
+      }
+    ],
+    "open_outlook": "No specific news emerged overnight, so market direction will hinge on the opening of the U.S. equity session. Traders should watch how the broad tech gains translate into early price action.",
+    "watchlist_today": [
+      "META",
+      "GOOGL",
+      "MSFT",
+      "AMZN",
+      "AAPL"
+    ],
+    "sources": [],
+    "caveats": [
+      "rToken prices shown are indicative quotes outside U.S. market hours and may differ from actual settlement prices."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": 2.083,
+      "advancers": 9,
+      "decliners": 1
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 699.67,
+      "end_price": 729.2,
+      "pct_change": 4.221,
+      "range_pct": 5.075,
+      "turnover_usdt": 14231036104.73
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 282.29,
+      "end_price": 293.1443,
+      "pct_change": 3.845,
+      "range_pct": 4.318,
+      "turnover_usdt": 11434975756.76
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 441.99,
+      "end_price": 458.59,
+      "pct_change": 3.756,
+      "range_pct": 4.663,
+      "turnover_usdt": 28350607598.47
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 260.25,
+      "end_price": 268.3622,
+      "pct_change": 3.117,
+      "range_pct": 3.997,
+      "turnover_usdt": 23806753073.28
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 330.3,
+      "end_price": 337.5089,
+      "pct_change": 2.183,
+      "range_pct": 4.366,
+      "turnover_usdt": 49371496515.28
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 393.06,
+      "end_price": 400.46,
+      "pct_change": 1.883,
+      "range_pct": 3.628,
+      "turnover_usdt": 403730367.54
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 140.76,
+      "end_price": 143.3484,
+      "pct_change": 1.839,
+      "range_pct": 5.222,
+      "turnover_usdt": 2154124317.33
+    },
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 513.07,
+      "end_price": 509.29,
+      "pct_change": -0.737,
+      "range_pct": 3.382,
+      "turnover_usdt": 6103132895.41
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 727.16,
+      "end_price": 730.92,
+      "pct_change": 0.517,
+      "range_pct": 1.099,
+      "turnover_usdt": 1633167394.01
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 677.6893,
+      "end_price": 679.12,
+      "pct_change": 0.211,
+      "range_pct": 1.257,
+      "turnover_usdt": 1866993657.34
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RTOPUSDT",
+      "ticker": "TOP",
+      "start_price": 17.19,
+      "end_price": 11.61,
+      "pct_change": -32.461,
+      "range_pct": 39.034,
+      "turnover_usdt": 191565848.37
+    },
+    {
+      "symbol": "RORCXUSDT",
+      "ticker": "ORCX",
+      "start_price": 10.03,
+      "end_price": 13.029,
+      "pct_change": 29.9,
+      "range_pct": 38.784,
+      "turnover_usdt": 77464203.63
+    },
+    {
+      "symbol": "RDFHUSDT",
+      "ticker": "DFH",
+      "start_price": 8.84,
+      "end_price": 6.457,
+      "pct_change": -26.957,
+      "range_pct": 34.85,
+      "turnover_usdt": 68332746.14
+    },
+    {
+      "symbol": "RTSATUSDT",
+      "ticker": "TSAT",
+      "start_price": 46.7,
+      "end_price": 56.21,
+      "pct_change": 20.364,
+      "range_pct": 27.024,
+      "turnover_usdt": 102263917.33
+    },
+    {
+      "symbol": "RVKTXUSDT",
+      "ticker": "VKTX",
+      "start_price": 40.07,
+      "end_price": 32.04,
+      "pct_change": -20.04,
+      "range_pct": 21.512,
+      "turnover_usdt": 532978207.82
+    },
+    {
+      "symbol": "RXPEVUSDT",
+      "ticker": "XPEV",
+      "start_price": 8.63,
+      "end_price": 10.331,
+      "pct_change": 19.71,
+      "range_pct": 20.8,
+      "turnover_usdt": 267121969.09
+    },
+    {
+      "symbol": "RBIPCUSDT",
+      "ticker": "BIPC",
+      "start_price": 39.53,
+      "end_price": 44.49,
+      "pct_change": 12.547,
+      "range_pct": 17.867,
+      "turnover_usdt": 1279037612.62
+    },
+    {
+      "symbol": "RPONYUSDT",
+      "ticker": "PONY",
+      "start_price": 2.725,
+      "end_price": 3.0608,
+      "pct_change": 12.323,
+      "range_pct": 16.33,
+      "turnover_usdt": 42308832.19
+    },
+    {
+      "symbol": "RRCUSUSDT",
+      "ticker": "RCUS",
+      "start_price": 18.18,
+      "end_price": 16.09,
+      "pct_change": -11.496,
+      "range_pct": 16.062,
+      "turnover_usdt": 311888332.71
+    },
+    {
+      "symbol": "RKORUUSDT",
+      "ticker": "KORU",
+      "start_price": 6.13,
+      "end_price": 6.8205,
+      "pct_change": 11.264,
+      "range_pct": 18.923,
+      "turnover_usdt": 936356669.09
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:META": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:GOOGL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:MSFT": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AMZN": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AAPL": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TOP": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:ORCX": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:DFH": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}"
+  }
+}
