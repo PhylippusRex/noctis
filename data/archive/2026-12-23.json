@@ -1,0 +1,379 @@
+{
+  "generated_at": "2026-12-23T11:59:53.270002+00:00",
+  "window_hours": 14,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "TDY rockets 58.7% as niche stocks surge overnight",
+    "mood": "mixed",
+    "summary": "Core mega\u2011cap tech names were largely flat, with five advancers and five decliners among the core group. Meanwhile a handful of smaller caps posted massive gains \u2013 TDY up nearly 59%, WH up 35%, HEPS up 25% and several others rising 12\u201122%. The move was uneven, reflecting strong sector\u2011specific activity rather than a broad market swing.",
+    "macro_context": [
+      {
+        "title": "Federal Reserve policy unchanged",
+        "detail": "No new Fed guidance or rate moves were reported overnight, and the yield curve remains non\u2011inverted, suggesting a stable monetary backdrop."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "AMD",
+        "pct_change": -1.887,
+        "why": "AMD fell 1.887% overnight, ranking 18th of 20 movers by magnitude and 5th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any US\u2011market news that could affect semiconductor sentiment."
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": -0.621,
+        "why": "TSLA declined 0.621% overnight, ranking 17th of 20 movers by magnitude and 11th in turnover.",
+        "confidence": "low",
+        "watch_today": "Monitor for any EV sector updates at the US open."
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": -0.33,
+        "why": "NVDA slipped 0.33% overnight, ranking 16th of 20 movers by magnitude and 2nd in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any chip\u2011related earnings or guidance news."
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": 0.264,
+        "why": "AMZN rose 0.264% overnight, ranking 9th of 20 movers by magnitude and 13th in turnover.",
+        "confidence": "low",
+        "watch_today": "Track any retail or cloud\u2011service commentary."
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": -0.258,
+        "why": "QQQ fell 0.258% overnight, ranking 15th of 20 movers by magnitude and 3rd in turnover.",
+        "confidence": "low",
+        "watch_today": "Observe overall tech\u2011sector flow at the open."
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": 0.112,
+        "why": "MSFT gained 0.112% overnight, ranking 10th of 20 movers by magnitude and 18th in turnover.",
+        "confidence": "low",
+        "watch_today": "Check for any Microsoft product or earnings updates."
+      },
+      {
+        "ticker": "GOOGL",
+        "pct_change": -0.077,
+        "why": "GOOGL slipped 0.077% overnight, ranking 14th of 20 movers by magnitude and 7th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any Alphabet ad\u2011revenue or AI news."
+      },
+      {
+        "ticker": "META",
+        "pct_change": 0.072,
+        "why": "META rose 0.072% overnight, ranking 11th of 20 movers by magnitude and 12th in turnover.",
+        "confidence": "low",
+        "watch_today": "Monitor social\u2011media and metaverse developments."
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": 0.041,
+        "why": "SPY edged up 0.041% overnight, ranking 12th of 20 movers by magnitude and 1st in turnover.",
+        "confidence": "low",
+        "watch_today": "Track overall market direction at the open."
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": 0.017,
+        "why": "AAPL gained 0.017% overnight, ranking 13th of 20 movers by magnitude and 17th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any iPhone or services news."
+      },
+      {
+        "ticker": "TDY",
+        "pct_change": 58.678,
+        "why": "TDY surged 58.678% overnight, ranking 1st of 20 movers by magnitude and 4th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any sector\u2011specific catalysts driving the rally."
+      },
+      {
+        "ticker": "WH",
+        "pct_change": 35.037,
+        "why": "WH jumped 35.037% overnight, ranking 2nd of 20 movers by magnitude and 9th in turnover.",
+        "confidence": "low",
+        "watch_today": "Monitor for any news affecting this ticker's niche market."
+      },
+      {
+        "ticker": "HEPS",
+        "pct_change": 24.634,
+        "why": "HEPS rose 24.634% overnight, ranking 3rd of 20 movers by magnitude and 19th in turnover.",
+        "confidence": "low",
+        "watch_today": "Observe any developments that could sustain the gain."
+      },
+      {
+        "ticker": "ILF",
+        "pct_change": 21.335,
+        "why": "ILF increased 21.335% overnight, ranking 4th of 20 movers by magnitude and 14th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any industry\u2011specific drivers."
+      },
+      {
+        "ticker": "AIZ",
+        "pct_change": -16.825,
+        "why": "AIZ fell 16.825% overnight, ranking 20th of 20 movers by magnitude and 8th in turnover.",
+        "confidence": "low",
+        "watch_today": "Monitor for any insurance sector news."
+      },
+      {
+        "ticker": "NEU",
+        "pct_change": 16.703,
+        "why": "NEU climbed 16.703% overnight, ranking 5th of 20 movers by magnitude and 10th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any biotech or pharma catalysts."
+      },
+      {
+        "ticker": "UFPT",
+        "pct_change": -15.955,
+        "why": "UFPT dropped 15.955% overnight, ranking 19th of 20 movers by magnitude and 16th in turnover.",
+        "confidence": "low",
+        "watch_today": "Monitor for any company\u2011specific setbacks."
+      },
+      {
+        "ticker": "DAO",
+        "pct_change": 15.389,
+        "why": "DAO rose 15.389% overnight, ranking 6th of 20 movers by magnitude and 20th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any decentralized finance news."
+      },
+      {
+        "ticker": "BAP",
+        "pct_change": 13.457,
+        "why": "BAP advanced 13.457% overnight, ranking 7th of 20 movers by magnitude and 6th in turnover.",
+        "confidence": "low",
+        "watch_today": "Observe any sector\u2011related drivers."
+      },
+      {
+        "ticker": "WIX",
+        "pct_change": 12.276,
+        "why": "WIX climbed 12.276% overnight, ranking 8th of 20 movers by magnitude and 15th in turnover.",
+        "confidence": "low",
+        "watch_today": "Watch for any web\u2011platform developments."
+      }
+    ],
+    "open_outlook": "With no specific news items reported overnight, traders should watch for any macro releases or earnings that could influence the mixed\u2011tone market at the 9:30\u202fET open. Pay particular attention to any Fed commentary that may arrive later in the session.",
+    "watchlist_today": [
+      "TDY",
+      "WH",
+      "HEPS",
+      "AIZ",
+      "NVDA"
+    ],
+    "sources": [
+      "research news:TDY",
+      "research news:WH",
+      "research news:HEPS",
+      "research rates"
+    ],
+    "caveats": [
+      "All rToken prices are indicative quotes outside US market hours; actual trading may differ at the open. No news\u2011driven reasons were identified for the moves, so interpretations rely solely on price statistics."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": -0.267,
+      "advancers": 5,
+      "decliners": 5
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 478.7642,
+      "end_price": 469.73,
+      "pct_change": -1.887,
+      "range_pct": 3.179,
+      "turnover_usdt": 162424867.69
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 392.94,
+      "end_price": 390.5,
+      "pct_change": -0.621,
+      "range_pct": 1.476,
+      "turnover_usdt": 96007274.32
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 135.6479,
+      "end_price": 135.2,
+      "pct_change": -0.33,
+      "range_pct": 3.177,
+      "turnover_usdt": 954840869.45
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 272.95,
+      "end_price": 273.67,
+      "pct_change": 0.264,
+      "range_pct": 0.663,
+      "turnover_usdt": 61179252.21
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 670.5209,
+      "end_price": 668.79,
+      "pct_change": -0.258,
+      "range_pct": 1.227,
+      "turnover_usdt": 663638243.18
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 458.7962,
+      "end_price": 459.31,
+      "pct_change": 0.112,
+      "range_pct": 1.244,
+      "turnover_usdt": 28667397.56
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 291.285,
+      "end_price": 291.06,
+      "pct_change": -0.077,
+      "range_pct": 0.968,
+      "turnover_usdt": 121845769.76
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 732.8,
+      "end_price": 733.33,
+      "pct_change": 0.072,
+      "range_pct": 1.335,
+      "turnover_usdt": 76881436.02
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 729.21,
+      "end_price": 729.51,
+      "pct_change": 0.041,
+      "range_pct": 0.743,
+      "turnover_usdt": 1105398428.18
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 341.9257,
+      "end_price": 341.984,
+      "pct_change": 0.017,
+      "range_pct": 0.535,
+      "turnover_usdt": 32430294.21
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RTDYUSDT",
+      "ticker": "TDY",
+      "start_price": 676.67,
+      "end_price": 1073.7267,
+      "pct_change": 58.678,
+      "range_pct": 59.908,
+      "turnover_usdt": 239657196.02
+    },
+    {
+      "symbol": "RWHUSDT",
+      "ticker": "WH",
+      "start_price": 75.54,
+      "end_price": 102.0067,
+      "pct_change": 35.037,
+      "range_pct": 35.752,
+      "turnover_usdt": 108446068.07
+    },
+    {
+      "symbol": "RHEPSUSDT",
+      "ticker": "HEPS",
+      "start_price": 1.45,
+      "end_price": 1.8072,
+      "pct_change": 24.634,
+      "range_pct": 26.821,
+      "turnover_usdt": 3433654.51
+    },
+    {
+      "symbol": "RILFUSDT",
+      "ticker": "ILF",
+      "start_price": 29.59,
+      "end_price": 35.9031,
+      "pct_change": 21.335,
+      "range_pct": 22.552,
+      "turnover_usdt": 57050411.45
+    },
+    {
+      "symbol": "RAIZUSDT",
+      "ticker": "AIZ",
+      "start_price": 300.49,
+      "end_price": 249.9333,
+      "pct_change": -16.825,
+      "range_pct": 18.322,
+      "turnover_usdt": 120700340.93
+    },
+    {
+      "symbol": "RNEUUSDT",
+      "ticker": "NEU",
+      "start_price": 685.1701,
+      "end_price": 799.6167,
+      "pct_change": 16.703,
+      "range_pct": 17.01,
+      "turnover_usdt": 107558843.33
+    },
+    {
+      "symbol": "RUFPTUSDT",
+      "ticker": "UFPT",
+      "start_price": 325.695,
+      "end_price": 273.7312,
+      "pct_change": -15.955,
+      "range_pct": 18.167,
+      "turnover_usdt": 43635764.75
+    },
+    {
+      "symbol": "RDAOUSDT",
+      "ticker": "DAO",
+      "start_price": 16.31,
+      "end_price": 18.82,
+      "pct_change": 15.389,
+      "range_pct": 17.688,
+      "turnover_usdt": 3045581.05
+    },
+    {
+      "symbol": "RBAPUSDT",
+      "ticker": "BAP",
+      "start_price": 348.66,
+      "end_price": 395.5795,
+      "pct_change": 13.457,
+      "range_pct": 14.659,
+      "turnover_usdt": 149967570.89
+    },
+    {
+      "symbol": "RWIXUSDT",
+      "ticker": "WIX",
+      "start_price": 57.8,
+      "end_price": 64.8955,
+      "pct_change": 12.276,
+      "range_pct": 12.847,
+      "turnover_usdt": 50981712.64
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:AMD": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:NVDA": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:AMZN": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:QQQ": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:TDY": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:WH": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:HEPS": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"techcrunch\", \"error\": \"\", \"items\": []}, {\"feed\": \"theverge\", \"error\": \"\", \"items\": []}, {\"feed\": \"wired\", \"error\": \"\", \"items\": []}, {\"feed\": \"arstechnica\", \"error\": \"\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"error\": \"\", \"items\": []}, {\"feed\": \"fed\", \"error\": \"\", \"items\": []}]",
+    "rates": "{\"fed_funds_target_upper\": {\"error\": \"\"}, \"fed_funds_target_lower\": {\"error\": \"\"}, \"t2y\": {\"error\": \"\"}, \"t10y\": {\"error\": \"\"}, \"t30y\": {\"error\": \"\"}, \"spread_10y2y\": {\"error\": \"\"}, \"breakeven_10y\": {\"error\": \"\"}, \"sofr\": {\"error\": \"\"}, \"mortgage_30y\": {\"error\": \"\"}, \"hy_spread\": {\"error\": \"\"}, \"ig_spread\": {\"error\": \"\"}, \"yield_curve_inverted\": false}"
+  }
+}
