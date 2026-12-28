@@ -1,0 +1,395 @@
+{
+  "generated_at": "2026-12-28T13:56:02.853530+00:00",
+  "window_hours": 64,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "GPRO rockets 67% overnight as other tokens swing wildly",
+    "mood": "mixed",
+    "summary": "Most mega\u2011cap tech tokens slipped modestly, with AMD, TSLA, NVDA, META, QQQ, GOOGL, AMZN, SPY and MSFT all down and only AAPL edging up. Non\u2011core tokens showed extreme divergence: GPRO surged 67%, BIPC jumped 13% while IONX plunged 27% and several others moved double\u2011digit percentages. The overall core average was a 0.5% decline, indicating a risk\u2011off tone heading into the US open.",
+    "macro_context": [
+      {
+        "title": "Fed policy unchanged",
+        "detail": "The Federal Reserve kept its target range at 4.0\u20114.25% on Dec\u202f28, with no change to rates."
+      },
+      {
+        "title": "Treasury yields flat",
+        "detail": "2\u2011year and 10\u2011year yields held near 4.85% and 5.02% respectively, with the 10Y\u20112Y spread at 0.19%."
+      },
+      {
+        "title": "Market sentiment extreme fear",
+        "detail": "The sentiment index registered an \"Extreme Fear\" reading of 13."
+      },
+      {
+        "title": "Wall Street survey on stock\u2011trading ban",
+        "detail": "A CNBC poll found 48% of voters prioritize a ban on government officials owning stocks."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "AMD",
+        "pct_change": -2.055,
+        "why": "AMD slipped 2.1% overnight, underperforming the core average decline of 0.5%.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": -0.921,
+        "why": "TSLA fell 0.9% overnight, underperforming the core average decline of 0.5%.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": -0.798,
+        "why": "NVDA fell 0.8% as The Verge highlighted commentary on Jensen Huang\u2019s leadership return, which may have weighed on sentiment.",
+        "confidence": "high",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": 0.698,
+        "why": "AAPL rose 0.7% overnight, modestly outperforming the core average.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "META",
+        "pct_change": -0.649,
+        "why": "META slipped 0.6% overnight, underperforming the core average decline of 0.5%.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": -0.47,
+        "why": "QQQ fell 0.5% overnight, aligning with the core average decline.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "GOOGL",
+        "pct_change": -0.307,
+        "why": "GOOGL dropped 0.3% overnight, slightly better than the core average decline.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": -0.244,
+        "why": "AMZN edged down 0.2% overnight, near the core average movement.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": -0.225,
+        "why": "SPY slipped 0.2% overnight, matching the core average decline.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": 0.054,
+        "why": "MSFT was flat, up 0.05% overnight, barely moving relative to the core average.",
+        "confidence": "low",
+        "watch_today": "NVDA"
+      },
+      {
+        "ticker": "GPRO",
+        "pct_change": 67.13,
+        "why": "GPRO surged 67.1% overnight, far outpacing the core average.",
+        "confidence": "low",
+        "watch_today": "GPRO"
+      },
+      {
+        "ticker": "IONX",
+        "pct_change": -26.988,
+        "why": "IONX plunged 27.0% overnight, dramatically underperforming the core average.",
+        "confidence": "low",
+        "watch_today": "IONX"
+      },
+      {
+        "ticker": "BIPC",
+        "pct_change": 13.206,
+        "why": "BIPC jumped 13.2% overnight, well above the core average movement.",
+        "confidence": "low",
+        "watch_today": "BIPC"
+      },
+      {
+        "ticker": "SKHU",
+        "pct_change": -12.739,
+        "why": "SKHU dropped 12.7% overnight, sharply under the core average.",
+        "confidence": "low",
+        "watch_today": "SKHU"
+      },
+      {
+        "ticker": "MUZ",
+        "pct_change": 12.403,
+        "why": "MUZ rose 12.4% overnight, significantly outperforming the core average.",
+        "confidence": "low",
+        "watch_today": "MUZ"
+      },
+      {
+        "ticker": "MULL",
+        "pct_change": -12.288,
+        "why": "MULL fell 12.3% overnight, markedly below the core average.",
+        "confidence": "low",
+        "watch_today": "MULL"
+      },
+      {
+        "ticker": "MUU",
+        "pct_change": -12.253,
+        "why": "MUU slid 12.3% overnight, well under the core average.",
+        "confidence": "low",
+        "watch_today": "MUU"
+      },
+      {
+        "ticker": "IRE",
+        "pct_change": -10.801,
+        "why": "IRE slipped 10.8% overnight, far below the core average.",
+        "confidence": "low",
+        "watch_today": "IRE"
+      },
+      {
+        "ticker": "VAL",
+        "pct_change": 9.824,
+        "why": "VAL climbed 9.8% overnight, well above the core average.",
+        "confidence": "low",
+        "watch_today": "VAL"
+      },
+      {
+        "ticker": "SKDD",
+        "pct_change": 9.508,
+        "why": "SKDD rose 9.5% overnight, noticeably outperforming the core average.",
+        "confidence": "low",
+        "watch_today": "SKDD"
+      }
+    ],
+    "open_outlook": "With the Fed keeping rates steady and Treasury yields unchanged, the market remains cautious. Combined with an extreme\u2011fear sentiment reading and a poll highlighting a potential stock\u2011trading ban, risk\u2011off bias is likely to persist into the 9:30\u202fET open.",
+    "watchlist_today": [
+      "NVDA",
+      "GPRO",
+      "BIPC",
+      "IONX",
+      "VAL"
+    ],
+    "sources": [
+      "news:NVDA",
+      "news:Wall Street",
+      "news:Fed",
+      "rates",
+      "sentiment"
+    ],
+    "caveats": [
+      "rToken prices are indicative quotes outside US market hours; actual trading may differ.",
+      "Most moves lack a specific news catalyst and are based solely on overnight price changes."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": -0.492,
+      "advancers": 2,
+      "decliners": 8
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 479.37,
+      "end_price": 469.52,
+      "pct_change": -2.055,
+      "range_pct": 3.874,
+      "turnover_usdt": 144476542.79
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 391.8,
+      "end_price": 388.19,
+      "pct_change": -0.921,
+      "range_pct": 2.369,
+      "turnover_usdt": 244666530.9
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 140.11,
+      "end_price": 138.9915,
+      "pct_change": -0.798,
+      "range_pct": 5.46,
+      "turnover_usdt": 1481088311.84
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 345.25,
+      "end_price": 347.661,
+      "pct_change": 0.698,
+      "range_pct": 1.434,
+      "turnover_usdt": 174664309.04
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 735.74,
+      "end_price": 730.9637,
+      "pct_change": -0.649,
+      "range_pct": 1.604,
+      "turnover_usdt": 141524881.66
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 678.73,
+      "end_price": 675.5385,
+      "pct_change": -0.47,
+      "range_pct": 1.397,
+      "turnover_usdt": 654018337.56
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 290.18,
+      "end_price": 289.29,
+      "pct_change": -0.307,
+      "range_pct": 1.975,
+      "turnover_usdt": 146562588.73
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 273.6689,
+      "end_price": 273.0,
+      "pct_change": -0.244,
+      "range_pct": 1.239,
+      "turnover_usdt": 98395978.3
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 738.02,
+      "end_price": 736.36,
+      "pct_change": -0.225,
+      "range_pct": 0.715,
+      "turnover_usdt": 591185389.87
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 464.75,
+      "end_price": 465.0,
+      "pct_change": 0.054,
+      "range_pct": 0.988,
+      "turnover_usdt": 70816451.32
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RGPROUSDT",
+      "ticker": "GPRO",
+      "start_price": 0.4816,
+      "end_price": 0.8049,
+      "pct_change": 67.13,
+      "range_pct": 78.135,
+      "turnover_usdt": 200146971.16
+    },
+    {
+      "symbol": "RIONXUSDT",
+      "ticker": "IONX",
+      "start_price": 12.0802,
+      "end_price": 8.82,
+      "pct_change": -26.988,
+      "range_pct": 33.177,
+      "turnover_usdt": 43982510.15
+    },
+    {
+      "symbol": "RBIPCUSDT",
+      "ticker": "BIPC",
+      "start_price": 39.3,
+      "end_price": 44.49,
+      "pct_change": 13.206,
+      "range_pct": 17.972,
+      "turnover_usdt": 1281821145.36
+    },
+    {
+      "symbol": "RSKHUUSDT",
+      "ticker": "SKHU",
+      "start_price": 7.85,
+      "end_price": 6.85,
+      "pct_change": -12.739,
+      "range_pct": 17.707,
+      "turnover_usdt": 9095609.36
+    },
+    {
+      "symbol": "RMUZUSDT",
+      "ticker": "MUZ",
+      "start_price": 6.2733,
+      "end_price": 7.0514,
+      "pct_change": 12.403,
+      "range_pct": 18.674,
+      "turnover_usdt": 178109193.27
+    },
+    {
+      "symbol": "RMULLUSDT",
+      "ticker": "MULL",
+      "start_price": 10.01,
+      "end_price": 8.78,
+      "pct_change": -12.288,
+      "range_pct": 18.108,
+      "turnover_usdt": 101962789.89
+    },
+    {
+      "symbol": "RMUUUSDT",
+      "ticker": "MUU",
+      "start_price": 13.915,
+      "end_price": 12.21,
+      "pct_change": -12.253,
+      "range_pct": 18.182,
+      "turnover_usdt": 688322944.96
+    },
+    {
+      "symbol": "RIREUSDT",
+      "ticker": "IRE",
+      "start_price": 18.0495,
+      "end_price": 16.1,
+      "pct_change": -10.801,
+      "range_pct": 27.181,
+      "turnover_usdt": 26255712.27
+    },
+    {
+      "symbol": "RVALUSDT",
+      "ticker": "VAL",
+      "start_price": 71.15,
+      "end_price": 78.14,
+      "pct_change": 9.824,
+      "range_pct": 15.294,
+      "turnover_usdt": 1081930400.57
+    },
+    {
+      "symbol": "RSKDDUSDT",
+      "ticker": "SKDD",
+      "start_price": 7.415,
+      "end_price": 8.12,
+      "pct_change": 9.508,
+      "range_pct": 16.049,
+      "turnover_usdt": 27100616.58
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:AMD": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"Europe finally builds world-class EVs \u2014 but will Americans pay the price?\", \"link\": \"https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs\", \"published\": \"2026-12-26T07:00:00-05:00\", \"summary\": \"Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's muc",
+    "news:NVDA": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"Jensen Huang and the dark side of the founder myth\", \"link\": \"https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth\", \"published\": \"2026-12-25T07:00:00-05:00\", \"summary\": \"It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and",
+    "news:AAPL": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"The Pixel Tag is almost the best Android tracker around\", \"link\": \"https://www.theverge.com/tech/1059189/google-pixel-tag-review\", \"published\": \"2026-12-28T07:00:00-05:00\", \"summary\": \"Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [&#82",
+    "news:META": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"I tried Adam Mosseri\u2019s $300 Negroni and unfortunately it\u2019s very good\", \"link\": \"https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni\", \"published\": \"2026-12-25T08:00:00-05:00\", \"summary\": \"I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \\\"dialed\\\" Negroni recipe. For the uninitiated, a ",
+    "news:GPRO": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:IONX": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:BIPC": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"items\": [{\"title\": \"Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey\", \"link\": \"https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html\", \"published\": \"Fri, 11 Dec 2026 20:37:45 GMT\", \"summary\": \"Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.\"}]}, {\"feed\": \"fed\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"items\": [{\"title\": \"Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors\", \"link\": \"https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html\", \"published\": \"Wed, 09 Dec 2026 22:59:12 GMT\", \"summary\": \"The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.\"}]}, {\"feed\": \"fed\", \"items\": [{\"title\": \"Federal Reserve Board announces that its additional capital requirement for the largest a",
+    "rates": "{\"fed_funds_target_upper\": {\"label\": \"Fed Funds Target Rate Upper Bound (%)\", \"date\": \"2026-12-28\", \"value\": \"4.25\", \"change\": 0.0}, \"fed_funds_target_lower\": {\"label\": \"Fed Funds Target Rate Lower Bound (%)\", \"date\": \"2026-12-28\", \"value\": \"4\", \"change\": 0.0}, \"t2y\": {\"label\": \"2-Year Treasury Yield (%)\", \"date\": \"2026-12-22\", \"value\": \"4.85\", \"change\": -0.01}, \"t10y\": {\"label\": \"10-Year Treasury Yield (%)\", \"date\": \"2026-12-22\", \"value\": \"5.02\", \"change\": 0.0}, \"t30y\": {\"label\": \"30-Year Treasury Yield (%)\", \"date\": \"2026-12-22\", \"value\": \"5.41\", \"change\": 0.0}, \"spread_10y2y\": {\"label\": \"10",
+    "sentiment": "{\"value\": \"13\", \"classification\": \"Extreme Fear\", \"timestamp\": \"1798416000\", \"realtime_value\": null, \"btc_price\": null}",
+    "web:NVDA": "- A Once - in - a - Decade Investment Opportunity : How a $10 , 000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 (aol.com, 20261228T111500Z)\n- A Once - in - a - Decade Investment Opportunity : How a $10 , 000 Investment in Nvidia Made Now Could Double Your Money by the End of 2027 (fool.com, 20261228T111500Z)\n- If You Buy Nvidia Today , Here What It Needs to Do to Double Your Money in 2027 (aol.com, 20261227T121500Z)"
+  }
+}
