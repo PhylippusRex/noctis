@@ -1,396 +1,394 @@
 {
-  "generated_at": "2026-12-29T13:19:08.413921+00:00",
-  "window_hours": 16,
+  "generated_at": "2026-12-30T12:34:08.714582+00:00",
+  "window_hours": 15,
   "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
   "briefing": {
-    "headline": "TSDD plunges 18.2% overnight amid broad market weakness",
+    "headline": "AMD climbs 1.14% as market gains modestly",
     "mood": "mixed",
-    "summary": "Mega\u2011cap tech stocks were mixed, with NVDA up modestly while AMD, AMZN, GOOGL, META and AAPL all slipped. Core indices (SPY, QQQ) edged lower, reflecting a narrow\u2011breadth decline. Small\u2011cap and niche tokens saw the biggest swings, led by TSDD down 18.2% and several mid\u2011caps rallying 10%\u201113%. Overall breadth was thin, pointing to risk\u2011off sentiment ahead of the US open.",
+    "summary": "Core mega\u2011cap tech stocks mostly nudged higher, with eight advancers versus two decliners, keeping the overall market in modest positive territory. Meanwhile, several non\u2011core tokens posted sharp swings, led by SENEA\u2019s 32% plunge and CMS\u2019s 16.6% surge, showing a mixed breadth. Turnover was strongest in NVDA and QQQ, highlighting continued liquidity in the tech sector. The overnight move reflects a risk\u2011on bias tempered by volatility in smaller or sector\u2011specific tokens.",
     "macro_context": [
       {
         "title": "Fed policy unchanged",
-        "detail": "The Federal Reserve kept its target range at 4.0\u20114.25% with no change announced on Dec 29."
+        "detail": "The Federal Reserve kept its target range at 4.0\u20114.25% on Dec 29, with no change to rates."
       },
       {
         "title": "Treasury yields",
-        "detail": "The 2\u2011year yield sits at 4.85% and the 10\u2011year at 5.04%."
+        "detail": "2\u2011year yield 4.85%, 10\u2011year 5.04%, 30\u2011year 5.44% as of Dec 28."
       },
       {
         "title": "Market sentiment",
-        "detail": "The sentiment index reads 12, indicating extreme fear."
+        "detail": "Sentiment index shows Extreme Fear (value 10)."
       },
       {
-        "title": "Political pressure on stock trading",
-        "detail": "A CNBC poll shows 48% of voters want a ban on government officials owning stocks."
+        "title": "Wall Street poll",
+        "detail": "A CNBC survey finds 48% of voters prioritize a ban on government officials owning stocks."
       }
     ],
     "movers": [
       {
         "ticker": "AMD",
-        "pct_change": -0.57,
-        "why": "AMD fell 0.57% overnight, ranking 16th in move size among 20 tickers and 8th in turnover.",
+        "pct_change": 1.137,
+        "why": "AMD rose 1.14% overnight, the 4th biggest mover among 20 tokens, with turnover ranking 10th and outpacing the core average gain of 0.34%.",
         "confidence": "low",
-        "watch_today": "Watch for any US pre\u2011market news that could affect chip demand."
-      },
-      {
-        "ticker": "NVDA",
-        "pct_change": 0.53,
-        "why": "NVDA rose 0.53% after news that Singapore charged Megaspeed, a firm tied to the Nvidia scandal, over illegal transfer of servers containing Nvidia chips.",
-        "confidence": "high",
-        "watch_today": "Watch for any further regulatory updates that could impact Nvidia exposure."
-      },
-      {
-        "ticker": "AMZN",
-        "pct_change": -0.279,
-        "why": "AMZN slipped 0.28% despite recent listings promoting discounted Apple Watch and Echo Show devices.",
-        "confidence": "medium",
-        "watch_today": "Watch for Amazon earnings hints or new product announcements."
-      },
-      {
-        "ticker": "QQQ",
-        "pct_change": -0.23,
-        "why": "QQQ declined 0.23% overnight, ranking 14th in move magnitude and 2nd in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch the tech sector pre\u2011market moves for guidance on the index."
-      },
-      {
-        "ticker": "MSFT",
-        "pct_change": 0.204,
-        "why": "MSFT edged up 0.20% overnight, ranking 8th in move size and 11th in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch for any AI\u2011related news that could move Microsoft."
-      },
-      {
-        "ticker": "GOOGL",
-        "pct_change": -0.151,
-        "why": "GOOGL dropped 0.15% overnight, ranking 13th in move magnitude and 5th in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch for any Google advertising or AI updates."
-      },
-      {
-        "ticker": "META",
-        "pct_change": -0.128,
-        "why": "META fell 0.13% overnight, ranking 12th in move size and 12th in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch for any social media policy or ad\u2011revenue news."
-      },
-      {
-        "ticker": "AAPL",
-        "pct_change": -0.122,
-        "why": "AAPL decreased 0.12% overnight, ranking 11th in move magnitude and 9th in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch for any iPhone supply or earnings guidance."
-      },
-      {
-        "ticker": "SPY",
-        "pct_change": -0.056,
-        "why": "SPY slipped 0.06% overnight, ranking 10th in move size and 3rd in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch broader market sentiment in pre\u2011market trading."
+        "watch_today": "AMD"
       },
       {
         "ticker": "TSLA",
-        "pct_change": -0.034,
-        "why": "TSLA dipped 0.03% overnight, ranking 9th in move magnitude and 6th in turnover.",
+        "pct_change": 0.769,
+        "why": "TSLA gained 0.77% overnight, ranking 5th in move size and 8th in turnover, modestly above the core average gain.",
         "confidence": "low",
-        "watch_today": "Watch for any EV policy or production updates."
+        "watch_today": "TSLA"
       },
       {
-        "ticker": "TSDD",
-        "pct_change": -18.202,
-        "why": "TSDD plunged 18.20% overnight, the largest mover among the set, ranking 20th in move size and 14th in turnover.",
+        "ticker": "QQQ",
+        "pct_change": 0.586,
+        "why": "QQQ advanced 0.59% overnight, the 6th largest move and 2nd highest turnover, beating the core average gain.",
         "confidence": "low",
-        "watch_today": "Watch for any news on the underlying asset that could explain the sharp drop."
+        "watch_today": "QQQ"
       },
       {
-        "ticker": "NVD",
-        "pct_change": -15.932,
-        "why": "NVD fell 15.93% overnight, ranking 19th in move size and 4th in turnover.",
-        "confidence": "low",
-        "watch_today": "Watch for any sector\u2011specific developments affecting NVD."
+        "ticker": "NVDA",
+        "pct_change": 0.35,
+        "why": "NVDA posted a 0.35% gain while tech news highlighted its extensive AI startup investments and a related legal case in Singapore, providing context for the modest upside.",
+        "confidence": "high",
+        "watch_today": "NVDA"
       },
       {
-        "ticker": "MAAS",
-        "pct_change": -14.619,
-        "why": "MAAS dropped 14.62% overnight, ranking 18th in move size and 18th in turnover.",
+        "ticker": "AMZN",
+        "pct_change": 0.259,
+        "why": "AMZN edged up 0.26% overnight, ranking 8th in move size and 12th in turnover, slightly above the core average.",
         "confidence": "low",
-        "watch_today": "Watch for any company\u2011specific announcements."
+        "watch_today": "AMZN"
       },
       {
-        "ticker": "IONX",
-        "pct_change": 13.387,
-        "why": "IONX surged 13.39% overnight, the top mover, ranking 1st in move size and 16th in turnover.",
+        "ticker": "MSFT",
+        "pct_change": 0.215,
+        "why": "MSFT rose 0.22% overnight, the 9th biggest mover with turnover rank 17, marginally below the core average gain.",
         "confidence": "low",
-        "watch_today": "Watch for any catalyst behind the strong rally."
+        "watch_today": "MSFT"
       },
       {
-        "ticker": "GEMI",
-        "pct_change": 12.644,
-        "why": "GEMI rose 12.64% overnight, ranking 2nd in move size and 20th in turnover.",
+        "ticker": "SPY",
+        "pct_change": 0.199,
+        "why": "SPY climbed 0.20% overnight, the 10th biggest move and 3rd in turnover, staying just above the core average.",
         "confidence": "low",
-        "watch_today": "Watch for any news that could sustain the upside."
+        "watch_today": "SPY"
       },
       {
-        "ticker": "LTBR",
-        "pct_change": 10.315,
-        "why": "LTBR climbed 10.32% overnight, ranking 3rd in move size and 19th in turnover.",
+        "ticker": "AAPL",
+        "pct_change": -0.105,
+        "why": "AAPL slipped 0.11% overnight, ranking 13th in move size and 9th in turnover, underperforming the core average.",
         "confidence": "low",
-        "watch_today": "Watch for any sector news that could affect LTBR."
+        "watch_today": "AAPL"
       },
       {
-        "ticker": "PACB",
-        "pct_change": 9.393,
-        "why": "PACB advanced 9.39% overnight, ranking 4th in move size and 13th in turnover.",
+        "ticker": "GOOGL",
+        "pct_change": 0.088,
+        "why": "GOOGL rose 0.09% overnight, the 11th biggest mover and 4th in turnover, below the core average gain.",
         "confidence": "low",
-        "watch_today": "Watch for any biotech developments."
+        "watch_today": "GOOGL"
       },
       {
-        "ticker": "FUBO",
-        "pct_change": 9.153,
-        "why": "FUBO gained 9.15% overnight, ranking 5th in move size and 15th in turnover.",
+        "ticker": "META",
+        "pct_change": -0.085,
+        "why": "META fell 0.09% overnight, the 12th largest move and 11th in turnover, lagging the core average.",
         "confidence": "low",
-        "watch_today": "Watch for streaming industry updates."
+        "watch_today": "META"
       },
       {
-        "ticker": "GPRO",
-        "pct_change": 7.072,
-        "why": "GPRO rose 7.07% overnight, ranking 6th in move size and 17th in turnover.",
+        "ticker": "SENEA",
+        "pct_change": -32.38,
+        "why": "SENEA plunged 32.38% overnight, the largest negative mover (20th) with turnover rank 18, far below the core average.",
         "confidence": "low",
-        "watch_today": "Watch for any gaming or VR news."
+        "watch_today": "SENEA"
       },
       {
-        "ticker": "WRBY",
-        "pct_change": -5.492,
-        "why": "WRBY fell 5.49% overnight, ranking 17th in move size and 10th in turnover.",
+        "ticker": "PLMR",
+        "pct_change": -19.88,
+        "why": "PLMR dropped 19.88% overnight, the 19th biggest mover with turnover rank 16, markedly under the core average.",
         "confidence": "low",
-        "watch_today": "Watch for any sector\u2011specific factors."
+        "watch_today": "PLMR"
+      },
+      {
+        "ticker": "ABUS",
+        "pct_change": -18.671,
+        "why": "ABUS fell 18.67% overnight, the 18th biggest mover and 13th in turnover, well under the core average.",
+        "confidence": "low",
+        "watch_today": "ABUS"
+      },
+      {
+        "ticker": "SXT",
+        "pct_change": -18.603,
+        "why": "SXT slipped 18.60% overnight, the 17th biggest mover with turnover rank 14, far below the core average.",
+        "confidence": "low",
+        "watch_today": "SXT"
+      },
+      {
+        "ticker": "PLBL",
+        "pct_change": -17.048,
+        "why": "PLBL declined 17.05% overnight, the 16th biggest mover and 19th in turnover, underperforming the core average.",
+        "confidence": "low",
+        "watch_today": "PLBL"
+      },
+      {
+        "ticker": "CMS",
+        "pct_change": 16.632,
+        "why": "CMS surged 16.63% overnight, the top mover (1st) with turnover rank 5, vastly outperforming the core average.",
+        "confidence": "low",
+        "watch_today": "CMS"
+      },
+      {
+        "ticker": "BMI",
+        "pct_change": -16.46,
+        "why": "BMI dropped 16.46% overnight, the 15th biggest mover and 15th in turnover, below the core average.",
+        "confidence": "low",
+        "watch_today": "BMI"
+      },
+      {
+        "ticker": "PNW",
+        "pct_change": -15.876,
+        "why": "PNW fell 15.88% overnight, the 14th biggest mover and 7th in turnover, under the core average.",
+        "confidence": "low",
+        "watch_today": "PNW"
+      },
+      {
+        "ticker": "IVA",
+        "pct_change": 15.145,
+        "why": "IVA rose 15.15% overnight, the 2nd biggest mover with turnover rank 20, well above the core average.",
+        "confidence": "low",
+        "watch_today": "IVA"
+      },
+      {
+        "ticker": "WWD",
+        "pct_change": 14.672,
+        "why": "WWD climbed 14.67% overnight, the 3rd biggest mover and 6th in turnover, surpassing the core average.",
+        "confidence": "low",
+        "watch_today": "WWD"
       }
     ],
-    "open_outlook": "Traders should watch for any Fed signals on further rate moves, as the chair defended another hike despite market wobble. Political pressure for a ban on government stock trading could also add to the risk\u2011off tone ahead of the 9:30\u202fET open.",
+    "open_outlook": "With the Fed keeping rates steady and market sentiment in extreme fear, traders should watch for any fresh macro data that could shift risk appetite. Tech\u2011focused news on Nvidia\u2019s AI investments may keep the sector in focus as the US open approaches.",
     "watchlist_today": [
       "NVDA",
-      "TSDD",
-      "NVD",
-      "IONX",
-      "GEMI"
+      "CMS",
+      "IVA",
+      "AMD",
+      "SPY"
     ],
     "sources": [
-      "news:NVDA",
-      "news:AMZN",
-      "news:Wall Street",
-      "news:Fed",
+      "TechCrunch (NVDA)",
+      "CNBC (Wall Street)",
+      "CNBC (Fed)",
       "rates",
       "sentiment"
     ],
     "caveats": [
-      "rToken prices are indicative quotes outside US market hours; actual open prices may differ.",
-      "Overnight moves reflect after\u2011hours trading and may not fully translate to the regular session."
+      "Token prices are indicative quotes outside US market hours and may not reflect actual trading prices.",
+      "Many tickers lack specific news; their move explanations are based solely on statistical data."
     ],
     "breadth": {
       "core_count": 10,
-      "core_avg_pct": -0.084,
-      "advancers": 2,
-      "decliners": 8
+      "core_avg_pct": 0.341,
+      "advancers": 8,
+      "decliners": 2
     }
   },
   "core_movers": [
     {
       "symbol": "RAMDUSDT",
       "ticker": "AMD",
-      "start_price": 482.66,
-      "end_price": 479.91,
-      "pct_change": -0.57,
-      "range_pct": 2.488,
-      "turnover_usdt": 164683775.43
-    },
-    {
-      "symbol": "RNVDAUSDT",
-      "ticker": "NVDA",
-      "start_price": 141.54,
-      "end_price": 142.29,
-      "pct_change": 0.53,
-      "range_pct": 1.392,
-      "turnover_usdt": 1100172362.46
-    },
-    {
-      "symbol": "RAMZNUSDT",
-      "ticker": "AMZN",
-      "start_price": 274.0,
-      "end_price": 273.2369,
-      "pct_change": -0.279,
-      "range_pct": 0.719,
-      "turnover_usdt": 173557783.45
-    },
-    {
-      "symbol": "RQQQUSDT",
-      "ticker": "QQQ",
-      "start_price": 678.96,
-      "end_price": 677.4,
-      "pct_change": -0.23,
-      "range_pct": 0.971,
-      "turnover_usdt": 1012289851.26
-    },
-    {
-      "symbol": "RMSFTUSDT",
-      "ticker": "MSFT",
-      "start_price": 464.2512,
-      "end_price": 465.2,
-      "pct_change": 0.204,
-      "range_pct": 0.771,
-      "turnover_usdt": 61409783.2
-    },
-    {
-      "symbol": "RGOOGLUSDT",
-      "ticker": "GOOGL",
-      "start_price": 290.1948,
-      "end_price": 289.7575,
-      "pct_change": -0.151,
-      "range_pct": 0.663,
-      "turnover_usdt": 195663128.18
-    },
-    {
-      "symbol": "RMETAUSDT",
-      "ticker": "META",
-      "start_price": 728.7,
-      "end_price": 727.7668,
-      "pct_change": -0.128,
-      "range_pct": 1.215,
-      "turnover_usdt": 44493921.54
-    },
-    {
-      "symbol": "RAAPLUSDT",
-      "ticker": "AAPL",
-      "start_price": 343.949,
-      "end_price": 343.53,
-      "pct_change": -0.122,
-      "range_pct": 0.808,
-      "turnover_usdt": 160667220.89
-    },
-    {
-      "symbol": "RSPYUSDT",
-      "ticker": "SPY",
-      "start_price": 738.7999,
-      "end_price": 738.389,
-      "pct_change": -0.056,
-      "range_pct": 0.273,
-      "turnover_usdt": 792235363.65
+      "start_price": 476.75,
+      "end_price": 482.17,
+      "pct_change": 1.137,
+      "range_pct": 1.8,
+      "turnover_usdt": 82299281.08
     },
     {
       "symbol": "RTSLAUSDT",
       "ticker": "TSLA",
-      "start_price": 385.1901,
-      "end_price": 385.06,
-      "pct_change": -0.034,
-      "range_pct": 0.71,
-      "turnover_usdt": 174533068.1
+      "start_price": 384.1334,
+      "end_price": 387.0882,
+      "pct_change": 0.769,
+      "range_pct": 1.239,
+      "turnover_usdt": 132680528.03
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 674.4,
+      "end_price": 678.3541,
+      "pct_change": 0.586,
+      "range_pct": 1.289,
+      "turnover_usdt": 436457628.81
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 140.15,
+      "end_price": 140.64,
+      "pct_change": 0.35,
+      "range_pct": 1.22,
+      "turnover_usdt": 910822168.54
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 273.87,
+      "end_price": 274.58,
+      "pct_change": 0.259,
+      "range_pct": 0.508,
+      "turnover_usdt": 57799823.5
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 461.2077,
+      "end_price": 462.2,
+      "pct_change": 0.215,
+      "range_pct": 0.827,
+      "turnover_usdt": 33429740.07
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 736.03,
+      "end_price": 737.4917,
+      "pct_change": 0.199,
+      "range_pct": 0.329,
+      "turnover_usdt": 312851956.72
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 342.94,
+      "end_price": 342.58,
+      "pct_change": -0.105,
+      "range_pct": 0.474,
+      "turnover_usdt": 83737542.83
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 285.2379,
+      "end_price": 285.4896,
+      "pct_change": 0.088,
+      "range_pct": 0.74,
+      "turnover_usdt": 172626255.55
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 721.1401,
+      "end_price": 720.53,
+      "pct_change": -0.085,
+      "range_pct": 1.079,
+      "turnover_usdt": 57855254.54
     }
   ],
   "other_movers": [
     {
-      "symbol": "RTSDDUSDT",
-      "ticker": "TSDD",
-      "start_price": 5.5,
-      "end_price": 4.4989,
-      "pct_change": -18.202,
-      "range_pct": 21.658,
-      "turnover_usdt": 14466522.4
+      "symbol": "RSENEAUSDT",
+      "ticker": "SENEA",
+      "start_price": 36.0,
+      "end_price": 24.3433,
+      "pct_change": -32.38,
+      "range_pct": 33.546,
+      "turnover_usdt": 6292347.59
     },
     {
-      "symbol": "RNVDUSDT",
-      "ticker": "NVD",
-      "start_price": 4.8413,
-      "end_price": 4.07,
-      "pct_change": -15.932,
-      "range_pct": 17.931,
-      "turnover_usdt": 212610828.51
+      "symbol": "RPLMRUSDT",
+      "ticker": "PLMR",
+      "start_price": 177.885,
+      "end_price": 142.5212,
+      "pct_change": -19.88,
+      "range_pct": 20.226,
+      "turnover_usdt": 33908863.95
     },
     {
-      "symbol": "RMAASUSDT",
-      "ticker": "MAAS",
-      "start_price": 24.01,
-      "end_price": 20.5,
-      "pct_change": -14.619,
-      "range_pct": 17.651,
-      "turnover_usdt": 5539402.33
+      "symbol": "RABUSUSDT",
+      "ticker": "ABUS",
+      "start_price": 3.8,
+      "end_price": 3.0905,
+      "pct_change": -18.671,
+      "range_pct": 29.689,
+      "turnover_usdt": 47552315.36
     },
     {
-      "symbol": "RIONXUSDT",
-      "ticker": "IONX",
-      "start_price": 8.6694,
-      "end_price": 9.83,
-      "pct_change": 13.387,
-      "range_pct": 15.925,
-      "turnover_usdt": 6940455.77
+      "symbol": "RSXTUSDT",
+      "ticker": "SXT",
+      "start_price": 124.075,
+      "end_price": 100.9933,
+      "pct_change": -18.603,
+      "range_pct": 18.857,
+      "turnover_usdt": 41872552.55
     },
     {
-      "symbol": "RGEMIUSDT",
-      "ticker": "GEMI",
-      "start_price": 1.305,
-      "end_price": 1.47,
-      "pct_change": 12.644,
-      "range_pct": 21.456,
-      "turnover_usdt": 1467224.08
+      "symbol": "RPLBLUSDT",
+      "ticker": "PLBL",
+      "start_price": 7.86,
+      "end_price": 6.52,
+      "pct_change": -17.048,
+      "range_pct": 22.726,
+      "turnover_usdt": 1583167.95
     },
     {
-      "symbol": "RLTBRUSDT",
-      "ticker": "LTBR",
-      "start_price": 3.49,
-      "end_price": 3.85,
-      "pct_change": 10.315,
-      "range_pct": 11.175,
-      "turnover_usdt": 2404714.08
+      "symbol": "RCMSUSDT",
+      "ticker": "CMS",
+      "start_price": 71.17,
+      "end_price": 83.0067,
+      "pct_change": 16.632,
+      "range_pct": 17.98,
+      "turnover_usdt": 169642927.47
     },
     {
-      "symbol": "RPACBUSDT",
-      "ticker": "PACB",
-      "start_price": 1.6406,
-      "end_price": 1.7947,
-      "pct_change": 9.393,
-      "range_pct": 10.362,
-      "turnover_usdt": 18930724.05
+      "symbol": "RBMIUSDT",
+      "ticker": "BMI",
+      "start_price": 159.59,
+      "end_price": 133.3212,
+      "pct_change": -16.46,
+      "range_pct": 16.835,
+      "turnover_usdt": 39489229.7
     },
     {
-      "symbol": "RFUBOUSDT",
-      "ticker": "FUBO",
-      "start_price": 5.9,
-      "end_price": 6.44,
-      "pct_change": 9.153,
-      "range_pct": 10.775,
-      "turnover_usdt": 12931152.2
+      "symbol": "RPNWUSDT",
+      "ticker": "PNW",
+      "start_price": 100.61,
+      "end_price": 84.6375,
+      "pct_change": -15.876,
+      "range_pct": 15.876,
+      "turnover_usdt": 138843338.07
     },
     {
-      "symbol": "RGPROUSDT",
-      "ticker": "GPRO",
-      "start_price": 0.8937,
-      "end_price": 0.9569,
-      "pct_change": 7.072,
-      "range_pct": 9.477,
-      "turnover_usdt": 6667061.41
+      "symbol": "RIVAUSDT",
+      "ticker": "IVA",
+      "start_price": 0.6814,
+      "end_price": 0.7846,
+      "pct_change": 15.145,
+      "range_pct": 19.064,
+      "turnover_usdt": 1126824.79
     },
     {
-      "symbol": "RWRBYUSDT",
-      "ticker": "WRBY",
-      "start_price": 19.3,
-      "end_price": 18.24,
-      "pct_change": -5.492,
-      "range_pct": 13.368,
-      "turnover_usdt": 81275922.26
+      "symbol": "RWWDUSDT",
+      "ticker": "WWD",
+      "start_price": 374.71,
+      "end_price": 429.6867,
+      "pct_change": 14.672,
+      "range_pct": 16.414,
+      "turnover_usdt": 154771946.77
     }
   ],
   "llm_used": "openai/gpt-oss-120b",
   "evidence": {
     "news:AMD": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
-    "news:NVDA": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": [{\"title\": \"Megaspeed now faces criminal charges in Singapore\", \"link\": \"https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/\", \"published\": \"Mon, 28 Dec 2026 21:24:37 +0000\", \"summary\": \"Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.\"}]}, {\"feed\": \"theverge\", \"items\": []},",
-    "news:AMZN": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"The Apple Watch Series 12 is back to its best price ahead of the new year\", \"link\": \"https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale\", \"published\": \"2026-12-28T12:16:06-05:00\", \"summary\": \"If you didn\u2019t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $",
+    "news:TSLA": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
     "news:QQQ": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
-    "news:MSFT": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
-    "news:TSDD": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
-    "news:NVD": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
-    "news:MAAS": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:NVDA": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": [{\"title\": \"Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots\", \"link\": \"https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/\", \"published\": \"Tue, 29 Dec 2026 16:05:00 +0000\", \"summary\": \"Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.\"}, {\"title\": \"Megaspeed now faces criminal charges in Singapore\", \"link\": \"https://techcrunch.com/2026/12/28/megaspeed-now-faces",
+    "news:AMZN": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:SENEA": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:PLMR": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:ABUS": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
     "news:Wall Street": "[{\"feed\": \"cnbc\", \"items\": [{\"title\": \"Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey\", \"link\": \"https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html\", \"published\": \"Fri, 11 Dec 2026 20:37:45 GMT\", \"summary\": \"Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.\"}]}, {\"feed\": \"fed\", \"items\": []}]",
     "news:Fed": "[{\"feed\": \"cnbc\", \"items\": [{\"title\": \"Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors\", \"link\": \"https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html\", \"published\": \"Wed, 09 Dec 2026 22:59:12 GMT\", \"summary\": \"The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.\"}]}, {\"feed\": \"fed\", \"items\": [{\"title\": \"Federal Reserve Board announces that its additional capital requirement for the largest a",
-    "rates": "{\"fed_funds_target_upper\": {\"label\": \"Fed Funds Target Rate Upper Bound (%)\", \"date\": \"2026-12-29\", \"value\": \"4.25\", \"change\": 0.0}, \"fed_funds_target_lower\": {\"label\": \"Fed Funds Target Rate Lower Bound (%)\", \"date\": \"2026-12-29\", \"value\": \"4\", \"change\": 0.0}, \"t2y\": {\"label\": \"2-Year Treasury Yield (%)\", \"date\": \"2026-12-24\", \"value\": \"4.85\", \"change\": -0.01}, \"t10y\": {\"label\": \"10-Year Treasury Yield (%)\", \"date\": \"2026-12-24\", \"value\": \"5.04\", \"change\": 0.01}, \"t30y\": {\"label\": \"30-Year Treasury Yield (%)\", \"date\": \"2026-12-24\", \"value\": \"5.43\", \"change\": 0.01}, \"spread_10y2y\": {\"label\": \"",
-    "sentiment": "{\"value\": \"12\", \"classification\": \"Extreme Fear\", \"timestamp\": \"1798502400\", \"realtime_value\": null, \"btc_price\": null}",
-    "web:MSFT": "- Alphabet vs . Microsoft : Here the Better Artificial Intelligence ( AI ) Stock to Buy With $10 , 000 Right Now (fool.com, 20261229T104500Z)\n- Alphabet vs . Microsoft : Here the Better Artificial Intelligence ( AI ) Stock to Buy With $10 , 000 Right Now (fool.com, 20261229T104500Z)\n- Alphabet vs . Microsoft : Here the Better Artificial Intelligence ( AI ) Stock to Buy With $10 , 000 Right Now (aol.com, 20261229T111500Z)"
+    "rates": "{\"fed_funds_target_upper\": {\"label\": \"Fed Funds Target Rate Upper Bound (%)\", \"date\": \"2026-12-29\", \"value\": \"4.25\", \"change\": 0.0}, \"fed_funds_target_lower\": {\"label\": \"Fed Funds Target Rate Lower Bound (%)\", \"date\": \"2026-12-29\", \"value\": \"4\", \"change\": 0.0}, \"t2y\": {\"label\": \"2-Year Treasury Yield (%)\", \"date\": \"2026-12-28\", \"value\": \"4.85\", \"change\": null}, \"t10y\": {\"label\": \"10-Year Treasury Yield (%)\", \"date\": \"2026-12-28\", \"value\": \"5.04\", \"change\": null}, \"t30y\": {\"label\": \"30-Year Treasury Yield (%)\", \"date\": \"2026-12-28\", \"value\": \"5.44\", \"change\": null}, \"spread_10y2y\": {\"label\": \"1",
+    "sentiment": "{\"value\": \"10\", \"classification\": \"Extreme Fear\", \"timestamp\": \"1798588800\", \"realtime_value\": null, \"btc_price\": null}"
   }
 }
