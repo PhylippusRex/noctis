@@ -1,0 +1,395 @@
+{
+  "generated_at": "2026-12-31T12:53:27.233294+00:00",
+  "window_hours": 15,
+  "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
+  "briefing": {
+    "headline": "AMD falls 1.45% as market turns risk\u2011off amid AI\u2011related headlines",
+    "mood": "risk-off",
+    "summary": "All ten core US tech giants and the broad market ETFs (SPY, QQQ) opened lower, reflecting a uniform risk\u2011off tone. The decline was led by mega\u2011caps such as AMD (-1.45%) and GOOGL (-1.07%). Only a handful of smaller\u2011cap tokens posted gains, with RGC up 8.62% and CYPH up 5.25%. Breadth was narrow, with ten decliners and no advancers among the core list.",
+    "macro_context": [
+      {
+        "title": "Fed Funds Rate Stable",
+        "detail": "The Federal Reserve kept its policy range unchanged at 4.00\u20114.25% on Dec\u202f30, leaving monetary policy unchanged."
+      },
+      {
+        "title": "Treasury Yields Flat",
+        "detail": "The 10\u2011year Treasury yield held near 5.07% and the 2\u2011year near 4.85%, indicating little shift in fixed\u2011income expectations."
+      },
+      {
+        "title": "Market Sentiment Extreme Fear",
+        "detail": "The sentiment index registered a value of 19, classified as Extreme Fear, underscoring heightened risk aversion."
+      },
+      {
+        "title": "Wall Street Survey",
+        "detail": "A recent CNBC poll shows 48% of voters prioritize a ban on government officials trading stocks, adding to the market\u2019s cautious mood."
+      }
+    ],
+    "movers": [
+      {
+        "ticker": "AMD",
+        "pct_change": -1.45,
+        "why": "AMD fell 1.45% overnight, matching the broader decline of core tech stocks; no specific news was found in the research feeds.",
+        "confidence": "low",
+        "watch_today": "watch turnover and broader tech sentiment"
+      },
+      {
+        "ticker": "GOOGL",
+        "pct_change": -1.065,
+        "why": "GOOGL dropped 1.07% after reports that the FBI is investigating a breach of code from its Gemini AI models, which may have dampened sentiment.",
+        "confidence": "medium",
+        "watch_today": "monitor further developments on the Gemini investigation"
+      },
+      {
+        "ticker": "META",
+        "pct_change": -0.802,
+        "why": "META slipped 0.80% as TechCrunch highlighted internal concerns about its AI strategy and The Verge noted its new AI data center\u2019s high power draw, contributing to a cautious tone.",
+        "confidence": "medium",
+        "watch_today": "watch for additional AI\u2011related news"
+      },
+      {
+        "ticker": "AMZN",
+        "pct_change": -0.777,
+        "why": "AMZN declined 0.78% in line with the overall market pullback; no specific news appeared in the feeds.",
+        "confidence": "low",
+        "watch_today": "watch overall retail sentiment"
+      },
+      {
+        "ticker": "QQQ",
+        "pct_change": -0.648,
+        "why": "QQQ fell 0.65% tracking the broader tech sell\u2011off; no news found.",
+        "confidence": "low",
+        "watch_today": "watch ETF flow patterns"
+      },
+      {
+        "ticker": "TSLA",
+        "pct_change": -0.633,
+        "why": "TSLA slipped 0.63% alongside other mega\u2011caps; no supporting news in the research.",
+        "confidence": "low",
+        "watch_today": "watch EV sector developments"
+      },
+      {
+        "ticker": "NVDA",
+        "pct_change": -0.625,
+        "why": "NVDA dropped 0.63% as part of the general decline; no news item was identified.",
+        "confidence": "low",
+        "watch_today": "watch semiconductor demand"
+      },
+      {
+        "ticker": "MSFT",
+        "pct_change": -0.53,
+        "why": "MSFT decreased 0.53% in line with peers; no news was found.",
+        "confidence": "low",
+        "watch_today": "watch cloud earnings outlook"
+      },
+      {
+        "ticker": "SPY",
+        "pct_change": -0.478,
+        "why": "SPY eased 0.48% reflecting the market\u2011wide downside; no news was identified.",
+        "confidence": "low",
+        "watch_today": "watch broad market indices"
+      },
+      {
+        "ticker": "AAPL",
+        "pct_change": -0.356,
+        "why": "AAPL fell 0.36% as the broader tech sector retreated; no news was found.",
+        "confidence": "low",
+        "watch_today": "watch iPhone supply updates"
+      },
+      {
+        "ticker": "PLBL",
+        "pct_change": -15.287,
+        "why": "PLBL plunged 15.29%, the largest mover in the sample; no news was identified to explain the move.",
+        "confidence": "low",
+        "watch_today": "watch for any company\u2011specific announcements"
+      },
+      {
+        "ticker": "MAAS",
+        "pct_change": -9.02,
+        "why": "MAAS slid 9.02% without any accompanying news in the feeds.",
+        "confidence": "low",
+        "watch_today": "monitor sector exposure"
+      },
+      {
+        "ticker": "RGC",
+        "pct_change": 8.624,
+        "why": "RGC jumped 8.62% as the top gainer; no news was found to explain the move.",
+        "confidence": "low",
+        "watch_today": "watch for catalyst announcements"
+      },
+      {
+        "ticker": "SHAZ",
+        "pct_change": -6.768,
+        "why": "SHAZ dropped 6.77% with no research\u2011backed catalyst.",
+        "confidence": "low",
+        "watch_today": "watch commodity price impact"
+      },
+      {
+        "ticker": "CYPH",
+        "pct_change": 5.253,
+        "why": "CYPH rose 5.25% but no news source mentioned it.",
+        "confidence": "low",
+        "watch_today": "watch crypto\u2011related developments"
+      },
+      {
+        "ticker": "IRE",
+        "pct_change": -4.726,
+        "why": "IRE fell 4.73% without specific coverage.",
+        "confidence": "low",
+        "watch_today": "monitor energy sector trends"
+      },
+      {
+        "ticker": "ASTX",
+        "pct_change": 4.3,
+        "why": "ASTX gained 4.30% with no identified news.",
+        "confidence": "low",
+        "watch_today": "watch biotech pipeline news"
+      },
+      {
+        "ticker": "TRVI",
+        "pct_change": -3.602,
+        "why": "TRVI slipped 3.60% with no supporting article.",
+        "confidence": "low",
+        "watch_today": "watch travel recovery data"
+      },
+      {
+        "ticker": "SOXS",
+        "pct_change": 3.551,
+        "why": "SOXS rose 3.55% but no news was found.",
+        "confidence": "low",
+        "watch_today": "watch semiconductor inventory levels"
+      },
+      {
+        "ticker": "NAMS",
+        "pct_change": -3.528,
+        "why": "NAMS fell 3.53% with no research evidence.",
+        "confidence": "low",
+        "watch_today": "watch market breadth indicators"
+      }
+    ],
+    "open_outlook": "Traders should keep an eye on any further developments from the FBI investigation into Google\u2019s Gemini AI code breach and Meta\u2019s AI data\u2011center story as the US market opens. With the Fed holding rates steady and Treasury yields flat, risk assets may remain under pressure.",
+    "watchlist_today": [
+      "AMD",
+      "GOOGL",
+      "META",
+      "NVDA",
+      "SPY"
+    ],
+    "sources": [
+      "news:GOOGL",
+      "news:META",
+      "news:Wall Street",
+      "Fed",
+      "rates",
+      "sentiment"
+    ],
+    "caveats": [
+      "rToken prices are indicative quotes outside US market hours and may not reflect the exact opening prices.",
+      "All moves are based on the last 15\u2011hour overnight window; intraday US trading may differ."
+    ],
+    "breadth": {
+      "core_count": 10,
+      "core_avg_pct": -0.736,
+      "advancers": 0,
+      "decliners": 10
+    }
+  },
+  "core_movers": [
+    {
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 472.5624,
+      "end_price": 465.71,
+      "pct_change": -1.45,
+      "range_pct": 2.154,
+      "turnover_usdt": 95433829.99
+    },
+    {
+      "symbol": "RGOOGLUSDT",
+      "ticker": "GOOGL",
+      "start_price": 281.8,
+      "end_price": 278.8,
+      "pct_change": -1.065,
+      "range_pct": 1.295,
+      "turnover_usdt": 123877147.79
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 704.9,
+      "end_price": 699.25,
+      "pct_change": -0.802,
+      "range_pct": 1.319,
+      "turnover_usdt": 800429005.25
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 271.84,
+      "end_price": 269.7276,
+      "pct_change": -0.777,
+      "range_pct": 1.549,
+      "turnover_usdt": 309028408.18
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 669.48,
+      "end_price": 665.1433,
+      "pct_change": -0.648,
+      "range_pct": 1.161,
+      "turnover_usdt": 509829813.03
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 387.08,
+      "end_price": 384.63,
+      "pct_change": -0.633,
+      "range_pct": 1.002,
+      "turnover_usdt": 149066485.81
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 136.1918,
+      "end_price": 135.34,
+      "pct_change": -0.625,
+      "range_pct": 1.564,
+      "turnover_usdt": 722963119.37
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 462.0,
+      "end_price": 459.55,
+      "pct_change": -0.53,
+      "range_pct": 0.855,
+      "turnover_usdt": 275901689.64
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 729.77,
+      "end_price": 726.28,
+      "pct_change": -0.478,
+      "range_pct": 0.673,
+      "turnover_usdt": 579474063.01
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 339.95,
+      "end_price": 338.74,
+      "pct_change": -0.356,
+      "range_pct": 0.686,
+      "turnover_usdt": 145837039.04
+    }
+  ],
+  "other_movers": [
+    {
+      "symbol": "RPLBLUSDT",
+      "ticker": "PLBL",
+      "start_price": 7.065,
+      "end_price": 5.985,
+      "pct_change": -15.287,
+      "range_pct": 16.207,
+      "turnover_usdt": 1734208.8
+    },
+    {
+      "symbol": "RMAASUSDT",
+      "ticker": "MAAS",
+      "start_price": 11.541,
+      "end_price": 10.5,
+      "pct_change": -9.02,
+      "range_pct": 18.716,
+      "turnover_usdt": 6431821.09
+    },
+    {
+      "symbol": "RRGCUSDT",
+      "ticker": "RGC",
+      "start_price": 4.87,
+      "end_price": 5.29,
+      "pct_change": 8.624,
+      "range_pct": 14.374,
+      "turnover_usdt": 1176595.78
+    },
+    {
+      "symbol": "RSHAZUSDT",
+      "ticker": "SHAZ",
+      "start_price": 28.96,
+      "end_price": 27.0,
+      "pct_change": -6.768,
+      "range_pct": 9.047,
+      "turnover_usdt": 32303710.11
+    },
+    {
+      "symbol": "RCYPHUSDT",
+      "ticker": "CYPH",
+      "start_price": 20.18,
+      "end_price": 21.24,
+      "pct_change": 5.253,
+      "range_pct": 11.893,
+      "turnover_usdt": 4630051.62
+    },
+    {
+      "symbol": "RIREUSDT",
+      "ticker": "IRE",
+      "start_price": 16.36,
+      "end_price": 15.5869,
+      "pct_change": -4.726,
+      "range_pct": 6.529,
+      "turnover_usdt": 4873441.17
+    },
+    {
+      "symbol": "RASTXUSDT",
+      "ticker": "ASTX",
+      "start_price": 13.72,
+      "end_price": 14.31,
+      "pct_change": 4.3,
+      "range_pct": 9.767,
+      "turnover_usdt": 3408704.24
+    },
+    {
+      "symbol": "RTRVIUSDT",
+      "ticker": "TRVI",
+      "start_price": 14.575,
+      "end_price": 14.05,
+      "pct_change": -3.602,
+      "range_pct": 16.741,
+      "turnover_usdt": 19486193.59
+    },
+    {
+      "symbol": "RSOXSUSDT",
+      "ticker": "SOXS",
+      "start_price": 39.99,
+      "end_price": 41.41,
+      "pct_change": 3.551,
+      "range_pct": 5.301,
+      "turnover_usdt": 521261798.12
+    },
+    {
+      "symbol": "RNAMSUSDT",
+      "ticker": "NAMS",
+      "start_price": 22.39,
+      "end_price": 21.6,
+      "pct_change": -3.528,
+      "range_pct": 15.984,
+      "turnover_usdt": 16671687.57
+    }
+  ],
+  "llm_used": "openai/gpt-oss-120b",
+  "evidence": {
+    "news:AMD": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:GOOGL": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": [{\"title\": \"How to get the AI pop-ups in your Google Docs to go away\", \"link\": \"https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\", \"published\": \"Wed, 30 Dec 2026 15:27:00 +0000\", \"summary\": \"Here's what you need to do to get those pesky \\\"write with Gemini\\\" pop-ups to go away.\"}]}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"Google\u2019s Gemini AI code breach is being investigated by the FBI\", \"link\": \"https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\", \"published\": \"2026-12-",
+    "news:META": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": [{\"title\": \"Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\", \"link\": \"https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\", \"published\": \"Wed, 30 Dec 2026 00:02:26 +0000\", \"summary\": \"If you think anything is private anymore, ask Alexandr Wang how his day is going.\"}]}, {\"feed\": \"theverge\", \"items\": [{\"title\": \"2026\u2019s biggest power play\", \"link\": \"https://www.theverge.com/repor",
+    "news:AMZN": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:QQQ": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:PLBL": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:MAAS": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:RGC": "[{\"feed\": \"cnbc\", \"items\": []}, {\"feed\": \"techcrunch\", \"items\": []}, {\"feed\": \"theverge\", \"items\": []}, {\"feed\": \"wired\", \"items\": []}, {\"feed\": \"arstechnica\", \"items\": []}]",
+    "news:Wall Street": "[{\"feed\": \"cnbc\", \"items\": [{\"title\": \"Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey\", \"link\": \"https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html\", \"published\": \"Fri, 11 Dec 2026 20:37:45 GMT\", \"summary\": \"Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.\"}]}, {\"feed\": \"fed\", \"items\": []}]",
+    "news:Fed": "[{\"feed\": \"cnbc\", \"items\": [{\"title\": \"Peterson: Kevin Warsh isn&apos;t riding to Wall Street&apos;s rescue \u2014 or doing Trump any favors\", \"link\": \"https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html\", \"published\": \"Wed, 09 Dec 2026 22:59:12 GMT\", \"summary\": \"The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.\"}]}, {\"feed\": \"fed\", \"items\": [{\"title\": \"Federal Reserve Board announces that its additional capital requirement for the largest a",
+    "rates": "{\"fed_funds_target_upper\": {\"label\": \"Fed Funds Target Rate Upper Bound (%)\", \"date\": \"2026-12-30\", \"value\": \"4.25\", \"change\": 0.0}, \"fed_funds_target_lower\": {\"label\": \"Fed Funds Target Rate Lower Bound (%)\", \"date\": \"2026-12-30\", \"value\": \"4\", \"change\": 0.0}, \"t2y\": {\"label\": \"2-Year Treasury Yield (%)\", \"date\": \"2026-12-29\", \"value\": \"4.85\", \"change\": 0.0}, \"t10y\": {\"label\": \"10-Year Treasury Yield (%)\", \"date\": \"2026-12-29\", \"value\": \"5.07\", \"change\": 0.03}, \"t30y\": {\"label\": \"30-Year Treasury Yield (%)\", \"date\": \"2026-12-29\", \"value\": \"5.46\", \"change\": 0.02}, \"spread_10y2y\": {\"label\": \"10",
+    "sentiment": "{\"value\": \"19\", \"classification\": \"Extreme Fear\", \"timestamp\": \"1798675200\", \"realtime_value\": null, \"btc_price\": null}"
+  }
+}

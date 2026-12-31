@@ -1,369 +1,360 @@
 {
-  "generated_at": "2026-12-30T12:34:08.714582+00:00",
+  "generated_at": "2026-12-31T12:53:27.233294+00:00",
   "window_hours": 15,
-  "universe_size": 3075,
-  "liquid_count": 3040,
+  "universe_size": 3076,
+  "liquid_count": 3017,
   "market_note": "Outside Nasdaq/NYSE hours, rToken prices are indicative quotes, not live exchange prices.",
   "movers": [
     {
-      "symbol": "RSENEAUSDT",
-      "ticker": "SENEA",
-      "start_price": 36.0,
-      "end_price": 24.3433,
-      "pct_change": -32.38,
-      "range_pct": 33.546,
-      "turnover_usdt": 6292347.59
-    },
-    {
-      "symbol": "RPLMRUSDT",
-      "ticker": "PLMR",
-      "start_price": 177.885,
-      "end_price": 142.5212,
-      "pct_change": -19.88,
-      "range_pct": 20.226,
-      "turnover_usdt": 33908863.95
-    },
-    {
-      "symbol": "RABUSUSDT",
-      "ticker": "ABUS",
-      "start_price": 3.8,
-      "end_price": 3.0905,
-      "pct_change": -18.671,
-      "range_pct": 29.689,
-      "turnover_usdt": 47552315.36
-    },
-    {
-      "symbol": "RSXTUSDT",
-      "ticker": "SXT",
-      "start_price": 124.075,
-      "end_price": 100.9933,
-      "pct_change": -18.603,
-      "range_pct": 18.857,
-      "turnover_usdt": 41872552.55
-    },
-    {
       "symbol": "RPLBLUSDT",
       "ticker": "PLBL",
-      "start_price": 7.86,
-      "end_price": 6.52,
-      "pct_change": -17.048,
-      "range_pct": 22.726,
-      "turnover_usdt": 1583167.95
-    },
-    {
-      "symbol": "RCMSUSDT",
-      "ticker": "CMS",
-      "start_price": 71.17,
-      "end_price": 83.0067,
-      "pct_change": 16.632,
-      "range_pct": 17.98,
-      "turnover_usdt": 169642927.47
-    },
-    {
-      "symbol": "RBMIUSDT",
-      "ticker": "BMI",
-      "start_price": 159.59,
-      "end_price": 133.3212,
-      "pct_change": -16.46,
-      "range_pct": 16.835,
-      "turnover_usdt": 39489229.7
-    },
-    {
-      "symbol": "RPNWUSDT",
-      "ticker": "PNW",
-      "start_price": 100.61,
-      "end_price": 84.6375,
-      "pct_change": -15.876,
-      "range_pct": 15.876,
-      "turnover_usdt": 138843338.07
-    },
-    {
-      "symbol": "RIVAUSDT",
-      "ticker": "IVA",
-      "start_price": 0.6814,
-      "end_price": 0.7846,
-      "pct_change": 15.145,
-      "range_pct": 19.064,
-      "turnover_usdt": 1126824.79
-    },
-    {
-      "symbol": "RWWDUSDT",
-      "ticker": "WWD",
-      "start_price": 374.71,
-      "end_price": 429.6867,
-      "pct_change": 14.672,
-      "range_pct": 16.414,
-      "turnover_usdt": 154771946.77
-    },
-    {
-      "symbol": "RBVNUSDT",
-      "ticker": "BVN",
-      "start_price": 20.75,
-      "end_price": 23.4715,
-      "pct_change": 13.116,
-      "range_pct": 15.492,
-      "turnover_usdt": 13598934.3
-    },
-    {
-      "symbol": "RPOSTUSDT",
-      "ticker": "POST",
-      "start_price": 74.57,
-      "end_price": 83.85,
-      "pct_change": 12.445,
-      "range_pct": 14.248,
-      "turnover_usdt": 64889316.02
-    },
-    {
-      "symbol": "RIMNMUSDT",
-      "ticker": "IMNM",
-      "start_price": 14.09,
-      "end_price": 12.51,
-      "pct_change": -11.214,
-      "range_pct": 14.123,
-      "turnover_usdt": 15100099.24
-    },
-    {
-      "symbol": "RTNDMUSDT",
-      "ticker": "TNDM",
-      "start_price": 16.8018,
-      "end_price": 15.0,
-      "pct_change": -10.724,
-      "range_pct": 16.546,
-      "turnover_usdt": 19518005.28
-    },
-    {
-      "symbol": "RGNKUSDT",
-      "ticker": "GNK",
-      "start_price": 24.81,
-      "end_price": 22.2007,
-      "pct_change": -10.517,
-      "range_pct": 15.112,
-      "turnover_usdt": 26979784.15
-    },
-    {
-      "symbol": "RSCIUSDT",
-      "ticker": "SCI",
-      "start_price": 76.03,
-      "end_price": 84.0067,
-      "pct_change": 10.492,
-      "range_pct": 12.044,
-      "turnover_usdt": 96388347.24
-    },
-    {
-      "symbol": "RCYPHUSDT",
-      "ticker": "CYPH",
-      "start_price": 16.1117,
-      "end_price": 17.2862,
-      "pct_change": 7.29,
-      "range_pct": 10.862,
-      "turnover_usdt": 2021643.03
+      "start_price": 7.065,
+      "end_price": 5.985,
+      "pct_change": -15.287,
+      "range_pct": 16.207,
+      "turnover_usdt": 1734208.8
     },
     {
       "symbol": "RMAASUSDT",
       "ticker": "MAAS",
-      "start_price": 12.46,
-      "end_price": 11.9789,
-      "pct_change": -3.861,
-      "range_pct": 14.683,
-      "turnover_usdt": 10131671.18
+      "start_price": 11.541,
+      "end_price": 10.5,
+      "pct_change": -9.02,
+      "range_pct": 18.716,
+      "turnover_usdt": 6431821.09
+    },
+    {
+      "symbol": "RRGCUSDT",
+      "ticker": "RGC",
+      "start_price": 4.87,
+      "end_price": 5.29,
+      "pct_change": 8.624,
+      "range_pct": 14.374,
+      "turnover_usdt": 1176595.78
+    },
+    {
+      "symbol": "RSHAZUSDT",
+      "ticker": "SHAZ",
+      "start_price": 28.96,
+      "end_price": 27.0,
+      "pct_change": -6.768,
+      "range_pct": 9.047,
+      "turnover_usdt": 32303710.11
+    },
+    {
+      "symbol": "RDGICBUSDT",
+      "ticker": "DGICB",
+      "start_price": 37.24,
+      "end_price": 35.27,
+      "pct_change": -5.29,
+      "range_pct": 14.97,
+      "turnover_usdt": 376216.03
+    },
+    {
+      "symbol": "RCYPHUSDT",
+      "ticker": "CYPH",
+      "start_price": 20.18,
+      "end_price": 21.24,
+      "pct_change": 5.253,
+      "range_pct": 11.893,
+      "turnover_usdt": 4630051.62
+    },
+    {
+      "symbol": "RIREUSDT",
+      "ticker": "IRE",
+      "start_price": 16.36,
+      "end_price": 15.5869,
+      "pct_change": -4.726,
+      "range_pct": 6.529,
+      "turnover_usdt": 4873441.17
+    },
+    {
+      "symbol": "RASTXUSDT",
+      "ticker": "ASTX",
+      "start_price": 13.72,
+      "end_price": 14.31,
+      "pct_change": 4.3,
+      "range_pct": 9.767,
+      "turnover_usdt": 3408704.24
+    },
+    {
+      "symbol": "RGOTUUSDT",
+      "ticker": "GOTU",
+      "start_price": 1.93,
+      "end_price": 1.85,
+      "pct_change": -4.145,
+      "range_pct": 13.409,
+      "turnover_usdt": 756203.57
+    },
+    {
+      "symbol": "RAAOXUSDT",
+      "ticker": "AAOX",
+      "start_price": 8.24,
+      "end_price": 7.9,
+      "pct_change": -4.126,
+      "range_pct": 5.583,
+      "turnover_usdt": 300020.21
+    },
+    {
+      "symbol": "RTRVIUSDT",
+      "ticker": "TRVI",
+      "start_price": 14.575,
+      "end_price": 14.05,
+      "pct_change": -3.602,
+      "range_pct": 16.741,
+      "turnover_usdt": 19486193.59
+    },
+    {
+      "symbol": "RSOXSUSDT",
+      "ticker": "SOXS",
+      "start_price": 39.99,
+      "end_price": 41.41,
+      "pct_change": 3.551,
+      "range_pct": 5.301,
+      "turnover_usdt": 521261798.12
+    },
+    {
+      "symbol": "RNAMSUSDT",
+      "ticker": "NAMS",
+      "start_price": 22.39,
+      "end_price": 21.6,
+      "pct_change": -3.528,
+      "range_pct": 15.984,
+      "turnover_usdt": 16671687.57
     },
     {
       "symbol": "RSOXLUSDT",
       "ticker": "SOXL",
-      "start_price": 37.14,
-      "end_price": 38.26,
-      "pct_change": 3.016,
-      "range_pct": 4.712,
-      "turnover_usdt": 942360285.61
+      "start_price": 35.36,
+      "end_price": 34.12,
+      "pct_change": -3.507,
+      "range_pct": 5.288,
+      "turnover_usdt": 942429456.12
     },
     {
-      "symbol": "RGPROUSDT",
-      "ticker": "GPRO",
-      "start_price": 0.7792,
-      "end_price": 0.8001,
-      "pct_change": 2.682,
-      "range_pct": 12.834,
-      "turnover_usdt": 8465715.4
+      "symbol": "RCMSUSDT",
+      "ticker": "CMS",
+      "start_price": 70.565,
+      "end_price": 68.39,
+      "pct_change": -3.082,
+      "range_pct": 20.714,
+      "turnover_usdt": 231405942.1
     },
     {
-      "symbol": "RSNDKUSDT",
-      "ticker": "SNDK",
-      "start_price": 86.22,
-      "end_price": 88.01,
-      "pct_change": 2.076,
-      "range_pct": 2.817,
-      "turnover_usdt": 153296025.23
-    },
-    {
-      "symbol": "RTEUSDT",
-      "ticker": "TE",
-      "start_price": 0.6045,
-      "end_price": 0.614,
-      "pct_change": 1.572,
-      "range_pct": 6.964,
-      "turnover_usdt": 956847.52
-    },
-    {
-      "symbol": "RAVGOUSDT",
-      "ticker": "AVGO",
-      "start_price": 397.85,
-      "end_price": 403.3088,
-      "pct_change": 1.372,
-      "range_pct": 1.971,
-      "turnover_usdt": 73844476.46
-    },
-    {
-      "symbol": "RANTUSDT",
-      "ticker": "ANT",
-      "start_price": 151.3235,
-      "end_price": 153.25,
-      "pct_change": 1.273,
-      "range_pct": 2.344,
-      "turnover_usdt": 517907677.78
-    },
-    {
-      "symbol": "RAMDUSDT",
-      "ticker": "AMD",
-      "start_price": 476.75,
-      "end_price": 482.17,
-      "pct_change": 1.137,
-      "range_pct": 1.8,
-      "turnover_usdt": 82299281.08
-    },
-    {
-      "symbol": "RINTCUSDT",
-      "ticker": "INTC",
-      "start_price": 57.4452,
-      "end_price": 58.09,
-      "pct_change": 1.122,
-      "range_pct": 1.567,
-      "turnover_usdt": 46799877.15
+      "symbol": "RBENUSDT",
+      "ticker": "BEN",
+      "start_price": 31.493,
+      "end_price": 30.55,
+      "pct_change": -2.994,
+      "range_pct": 16.346,
+      "turnover_usdt": 61439402.69
     },
     {
       "symbol": "RMUUSDT",
       "ticker": "MU",
-      "start_price": 711.3,
-      "end_price": 719.23,
-      "pct_change": 1.115,
-      "range_pct": 1.676,
-      "turnover_usdt": 577895796.11
+      "start_price": 696.2772,
+      "end_price": 684.88,
+      "pct_change": -1.637,
+      "range_pct": 2.506,
+      "turnover_usdt": 397953293.34
     },
     {
-      "symbol": "RTSLAUSDT",
-      "ticker": "TSLA",
-      "start_price": 384.1334,
-      "end_price": 387.0882,
-      "pct_change": 0.769,
-      "range_pct": 1.239,
-      "turnover_usdt": 132680528.03
+      "symbol": "RAMDUSDT",
+      "ticker": "AMD",
+      "start_price": 472.5624,
+      "end_price": 465.71,
+      "pct_change": -1.45,
+      "range_pct": 2.154,
+      "turnover_usdt": 95433829.99
     },
     {
-      "symbol": "RQQQUSDT",
-      "ticker": "QQQ",
-      "start_price": 674.4,
-      "end_price": 678.3541,
-      "pct_change": 0.586,
-      "range_pct": 1.289,
-      "turnover_usdt": 436457628.81
-    },
-    {
-      "symbol": "RSPCXUSDT",
-      "ticker": "SPCX",
-      "start_price": 154.49,
-      "end_price": 155.1315,
-      "pct_change": 0.415,
-      "range_pct": 1.1,
-      "turnover_usdt": 134022052.54
-    },
-    {
-      "symbol": "RNVDAUSDT",
-      "ticker": "NVDA",
-      "start_price": 140.15,
-      "end_price": 140.64,
-      "pct_change": 0.35,
-      "range_pct": 1.22,
-      "turnover_usdt": 910822168.54
-    },
-    {
-      "symbol": "RIWMUSDT",
-      "ticker": "IWM",
-      "start_price": 266.3464,
-      "end_price": 267.08,
-      "pct_change": 0.275,
-      "range_pct": 0.324,
-      "turnover_usdt": 123143977.7
-    },
-    {
-      "symbol": "RAMZNUSDT",
-      "ticker": "AMZN",
-      "start_price": 273.87,
-      "end_price": 274.58,
-      "pct_change": 0.259,
-      "range_pct": 0.508,
-      "turnover_usdt": 57799823.5
-    },
-    {
-      "symbol": "RMSFTUSDT",
-      "ticker": "MSFT",
-      "start_price": 461.2077,
-      "end_price": 462.2,
-      "pct_change": 0.215,
-      "range_pct": 0.827,
-      "turnover_usdt": 33429740.07
-    },
-    {
-      "symbol": "RVOOUSDT",
-      "ticker": "VOO",
-      "start_price": 676.71,
-      "end_price": 678.1225,
-      "pct_change": 0.209,
-      "range_pct": 0.353,
-      "turnover_usdt": 68213815.9
-    },
-    {
-      "symbol": "RSPYUSDT",
-      "ticker": "SPY",
-      "start_price": 736.03,
-      "end_price": 737.4917,
-      "pct_change": 0.199,
-      "range_pct": 0.329,
-      "turnover_usdt": 312851956.72
-    },
-    {
-      "symbol": "RAAPLUSDT",
-      "ticker": "AAPL",
-      "start_price": 342.94,
-      "end_price": 342.58,
-      "pct_change": -0.105,
-      "range_pct": 0.474,
-      "turnover_usdt": 83737542.83
+      "symbol": "RAVGOUSDT",
+      "ticker": "AVGO",
+      "start_price": 393.2161,
+      "end_price": 388.3,
+      "pct_change": -1.25,
+      "range_pct": 1.777,
+      "turnover_usdt": 50020379.46
     },
     {
       "symbol": "RGOOGLUSDT",
       "ticker": "GOOGL",
-      "start_price": 285.2379,
-      "end_price": 285.4896,
-      "pct_change": 0.088,
-      "range_pct": 0.74,
-      "turnover_usdt": 172626255.55
-    },
-    {
-      "symbol": "RMETAUSDT",
-      "ticker": "META",
-      "start_price": 721.1401,
-      "end_price": 720.53,
-      "pct_change": -0.085,
-      "range_pct": 1.079,
-      "turnover_usdt": 57855254.54
+      "start_price": 281.8,
+      "end_price": 278.8,
+      "pct_change": -1.065,
+      "range_pct": 1.295,
+      "turnover_usdt": 123877147.79
     },
     {
       "symbol": "RGOOGUSDT",
       "ticker": "GOOG",
-      "start_price": 281.4,
-      "end_price": 281.6,
-      "pct_change": 0.071,
-      "range_pct": 0.661,
-      "turnover_usdt": 130832662.07
+      "start_price": 278.2,
+      "end_price": 275.31,
+      "pct_change": -1.039,
+      "range_pct": 1.301,
+      "turnover_usdt": 214126162.14
+    },
+    {
+      "symbol": "RFRMIUSDT",
+      "ticker": "FRMI",
+      "start_price": 1.7151,
+      "end_price": 1.7316,
+      "pct_change": 0.962,
+      "range_pct": 4.373,
+      "turnover_usdt": 17787535.22
+    },
+    {
+      "symbol": "RANTUSDT",
+      "ticker": "ANT",
+      "start_price": 153.7,
+      "end_price": 152.34,
+      "pct_change": -0.885,
+      "range_pct": 2.642,
+      "turnover_usdt": 350132482.53
+    },
+    {
+      "symbol": "RSNDKUSDT",
+      "ticker": "SNDK",
+      "start_price": 85.55,
+      "end_price": 84.8423,
+      "pct_change": -0.827,
+      "range_pct": 2.127,
+      "turnover_usdt": 103100645.45
+    },
+    {
+      "symbol": "RMETAUSDT",
+      "ticker": "META",
+      "start_price": 704.9,
+      "end_price": 699.25,
+      "pct_change": -0.802,
+      "range_pct": 1.319,
+      "turnover_usdt": 800429005.25
+    },
+    {
+      "symbol": "RAMZNUSDT",
+      "ticker": "AMZN",
+      "start_price": 271.84,
+      "end_price": 269.7276,
+      "pct_change": -0.777,
+      "range_pct": 1.549,
+      "turnover_usdt": 309028408.18
+    },
+    {
+      "symbol": "RQQQUSDT",
+      "ticker": "QQQ",
+      "start_price": 669.48,
+      "end_price": 665.1433,
+      "pct_change": -0.648,
+      "range_pct": 1.161,
+      "turnover_usdt": 509829813.03
+    },
+    {
+      "symbol": "RTSLAUSDT",
+      "ticker": "TSLA",
+      "start_price": 387.08,
+      "end_price": 384.63,
+      "pct_change": -0.633,
+      "range_pct": 1.002,
+      "turnover_usdt": 149066485.81
+    },
+    {
+      "symbol": "RSXTUSDT",
+      "ticker": "SXT",
+      "start_price": 122.23,
+      "end_price": 123.0,
+      "pct_change": 0.63,
+      "range_pct": 18.487,
+      "turnover_usdt": 39664783.52
+    },
+    {
+      "symbol": "RNVDAUSDT",
+      "ticker": "NVDA",
+      "start_price": 136.1918,
+      "end_price": 135.34,
+      "pct_change": -0.625,
+      "range_pct": 1.564,
+      "turnover_usdt": 722963119.37
+    },
+    {
+      "symbol": "RDJTUSDT",
+      "ticker": "DJT",
+      "start_price": 1.63,
+      "end_price": 1.6391,
+      "pct_change": 0.558,
+      "range_pct": 3.681,
+      "turnover_usdt": 1585481.31
+    },
+    {
+      "symbol": "RMSFTUSDT",
+      "ticker": "MSFT",
+      "start_price": 462.0,
+      "end_price": 459.55,
+      "pct_change": -0.53,
+      "range_pct": 0.855,
+      "turnover_usdt": 275901689.64
+    },
+    {
+      "symbol": "RARQQUSDT",
+      "ticker": "ARQQ",
+      "start_price": 22.93,
+      "end_price": 23.05,
+      "pct_change": 0.523,
+      "range_pct": 3.969,
+      "turnover_usdt": 1789156.83
+    },
+    {
+      "symbol": "RSPYUSDT",
+      "ticker": "SPY",
+      "start_price": 729.77,
+      "end_price": 726.28,
+      "pct_change": -0.478,
+      "range_pct": 0.673,
+      "turnover_usdt": 579474063.01
+    },
+    {
+      "symbol": "RIWMUSDT",
+      "ticker": "IWM",
+      "start_price": 262.5,
+      "end_price": 261.355,
+      "pct_change": -0.436,
+      "range_pct": 0.505,
+      "turnover_usdt": 367778925.96
+    },
+    {
+      "symbol": "RPLTRUSDT",
+      "ticker": "PLTR",
+      "start_price": 213.08,
+      "end_price": 212.1834,
+      "pct_change": -0.421,
+      "range_pct": 1.647,
+      "turnover_usdt": 147410593.84
+    },
+    {
+      "symbol": "RIVVUSDT",
+      "ticker": "IVV",
+      "start_price": 732.39,
+      "end_price": 729.3182,
+      "pct_change": -0.419,
+      "range_pct": 0.637,
+      "turnover_usdt": 1630274609.36
+    },
+    {
+      "symbol": "RAAPLUSDT",
+      "ticker": "AAPL",
+      "start_price": 339.95,
+      "end_price": 338.74,
+      "pct_change": -0.356,
+      "range_pct": 0.686,
+      "turnover_usdt": 145837039.04
+    },
+    {
+      "symbol": "RSPCXUSDT",
+      "ticker": "SPCX",
+      "start_price": 150.692,
+      "end_price": 150.25,
+      "pct_change": -0.293,
+      "range_pct": 1.407,
+      "turnover_usdt": 131587572.05
     }
   ]
 }
